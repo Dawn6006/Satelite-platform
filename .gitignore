@@ -1,0 +1,26 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+.codex_tmp/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 前端依赖
+node_modules/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 日志文件
+*.log
+
+# 敏感配置
+.env
+.env.local

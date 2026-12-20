@@ -1,0 +1,54 @@
+stk.v.11.0
+WrittenBy    STK_v11.6.0
+
+BEGIN Constellation
+
+    Name		 Ground_Facility_Constellation
+    BEGIN Definition
+
+        Object		 Facility/GroundStation_3_0
+        Object		 Facility/GroundStation_3_1
+        Object		 Facility/GroundStation_3_2
+        Object		 Facility/GroundStation_3_3
+        Object		 Facility/GroundStation_3_4
+        Object		 Facility/GroundStation_3_5
+        Object		 Facility/GroundStation_3_6
+        Object		 Facility/GroundStation_3_7
+        Object		 Facility/GroundStation_3_8
+        Object		 Facility/GroundStation_3_9
+        Object		 Facility/GroundStation_3_10
+        Object		 Facility/GroundStation_3_11
+        Object		 Facility/GroundStation_3_12
+        Object		 Facility/GroundStation_3_13
+        Object		 Facility/GroundStation_3_14
+        Object		 Facility/Fixed_Terminal_0
+        Object		 Facility/Fixed_Terminal_1
+        Object		 Facility/Fixed_Terminal_2
+        Object		 Facility/Fixed_Terminal_3
+        Object		 Facility/Fixed_Terminal_4
+        Object		 Aircraft/Flying_Terminal_0
+        Object		 Aircraft/Flying_Terminal_1
+        Object		 Aircraft/Flying_Terminal_2
+        Object		 Aircraft/Flying_Terminal_3
+        Object		 Aircraft/Flying_Terminal_4
+        Type		 Constellation
+        FromOperator		 Or
+        FromOrder		 1
+        ToOperator		 Or
+        ToOrder		 1
+        ToParentConstraint		 AnyParent
+        FromParentConstraint		 AnyParent
+
+    END Definition
+
+    BEGIN Extensions
+
+        BEGIN ADFFileData
+        END ADFFileData
+
+        BEGIN Desc
+        END Desc
+
+    END Extensions
+
+END Constellation

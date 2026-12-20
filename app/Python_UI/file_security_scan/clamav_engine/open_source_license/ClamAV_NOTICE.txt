@@ -1,0 +1,8 @@
+ClamAV 开源组件说明
+
+本软件随带 ClamAV 作为文件导入前的安全扫描工具。
+ClamAV 版权归其原作者和贡献者所有。
+
+本软件仅通过命令行调用 scan_program/clamscan.exe，不修改 ClamAV 源代码。
+
+随盘分发时，请保留本目录中的许可证文件。

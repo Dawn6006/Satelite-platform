@@ -1,0 +1,2 @@
+﻿Simulation_Start_Time,Simulation_End_Time,Terminal_Type,Terminal_ID,Segment_ID,Link_Status,Start_Time,End_Time,Duration,Serving_Satellite_ID,Serving_Downlink_Tx_Beam_ID,Serving_Uplink_Rx_Beam_ID,Change_Type,Signaling_Downlink_Tx_Beam_ID,Signaling_Uplink_Rx_Beam_ID
+0.0,300.0,TTC_Station,TTC_Station_6,,no_link,,,,,,,,,

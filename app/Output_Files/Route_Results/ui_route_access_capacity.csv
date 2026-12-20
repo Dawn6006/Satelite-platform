@@ -1,0 +1,1201 @@
+﻿time_index,source_node_id,target_node_id,endpoint_role,endpoint_node_id,direction,satellite_id,system_id,beam_id,c_n0_db_hz,max_information_rate_kbps,modulation,coding,occupied_bandwidth_khz,required_rate_kbps,demand_satisfied,budget_source,status,failure_reason
+0,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+0,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+0,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_0,73.44223054309808,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+0,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,77.06405572421167,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+1,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+1,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+1,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.9201826422998,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+1,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.44200782341343,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+2,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+2,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+2,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.99800092989011,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+2,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.51982611100374,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+3,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+3,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+3,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,73.07568320129297,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+3,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.5975083824066,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+4,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+4,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+4,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.15328321096752,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+4,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.77510839208114,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+5,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+5,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+5,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.5308346235785,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+5,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.05265980469213,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+6,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+6,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+6,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.9083387885259,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+6,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.43016396963952,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+7,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+7,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+7,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.78579703984371,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+7,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.30762222095734,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+8,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+8,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+8,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.06321069622473,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+8,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.5850358773383,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+9,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+9,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+9,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.74058128942968,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+9,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.3624064705433,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+10,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+10,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+10,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.917909651591,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+10,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.43973483270463,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+11,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+11,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+11,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.49519692233213,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+11,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,76.01702210344575,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+12,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+12,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+12,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.47244508117532,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+12,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.99427026228895,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+13,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+13,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+13,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.74965500935537,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+13,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.37148019046901,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+14,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+14,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+14,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.42682816646499,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+14,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.94865334757861,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+15,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+15,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+15,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,72.10396530076525,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+15,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.62579048187888,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+16,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+16,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+16,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.78106784098026,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+16,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.30289302209388,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+17,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+17,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+17,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.65813696927339,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,unreserved_beam_readonly,ok,
+17,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.27996215038701,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+18,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+18,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+18,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.43517385289351,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+18,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.95699903400714,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+19,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+19,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+19,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.01217988008472,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+19,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.53400506119834,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+20,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+20,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+20,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.48915536100154,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+20,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.01098054211516,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+21,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+21,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+21,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.96610236708702,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+21,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.48792754820064,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+22,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+22,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+22,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.84302164967048,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+22,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.4648468307841,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+23,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+23,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+23,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.3199143024691,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+23,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.84173948358273,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+24,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+24,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+24,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.49678164368913,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+24,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,75.01860682480276,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+25,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+25,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+25,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.87362350874426,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+25,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.39544868985789,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+26,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+26,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+26,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.55037065671348,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+26,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.1721958378271,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+27,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+27,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+27,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.32677662972782,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+27,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.84860181084144,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+28,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+28,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+28,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,71.00316370532627,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+28,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.5249888864399,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+29,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+29,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+29,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.47953514825895,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+29,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.00136032937257,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+30,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+30,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+30,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.55589192259376,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+30,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.07771710370739,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+31,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+31,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+31,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.23223557109489,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+31,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.75406075220852,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+32,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+32,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+32,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.20856584390648,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+32,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.73039102502011,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+33,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+33,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+33,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.98488425604731,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+33,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.50670943716094,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+34,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+34,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+34,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.76119195979027,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+34,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.2830171409039,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+35,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+35,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+35,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.23748970991375,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+35,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.8593148910274,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+36,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+36,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+36,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.11377793511792,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+36,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.63560311623155,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+37,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+37,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+37,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.49005785143919,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+37,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.01188303255282,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+38,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+38,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+38,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.16633055893018,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+38,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.68815574004381,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+39,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+39,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+39,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.54259675317854,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+39,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,74.06442193429217,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+40,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+40,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+40,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.8188568168593,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+40,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.44068199797292,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+41,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+41,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+41,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.69511215778039,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+41,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.21693733889401,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+42,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+42,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+42,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.7713634286824,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+42,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.29318860979603,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+43,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+43,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+43,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,70.147610978995,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+43,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.66943616010863,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+44,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+44,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+44,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.72385592997836,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+44,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,73.24568111109198,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+45,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+45,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+45,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.00009929467944,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+45,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.52192447579307,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+46,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+46,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+46,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.27634167078924,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+46,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.79816685190283,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+47,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+47,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+47,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.15258336513335,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+47,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.67440854624698,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+48,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+48,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+48,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.32882569633537,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+48,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.850650877449,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+49,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+49,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+49,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.20506888396528,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+49,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.8268940650789,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+50,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+50,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+50,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.3813142193855,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+50,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.90313940049913,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+51,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+51,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+51,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.85756172001254,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+51,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.37938690112617,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+52,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+52,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+52,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.83381265604498,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+52,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.35563783715861,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+53,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+53,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+53,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.21006719891838,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+53,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.73189238003201,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+54,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+54,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+54,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.68632625764408,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+54,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.3081514387577,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+55,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+55,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+55,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,69.36259081487583,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+55,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.88441599598946,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+56,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+56,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+56,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.33886108939924,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+56,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.8606862705129,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+57,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+57,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+57,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.91513754185601,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+57,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.43696272296964,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+58,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+58,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+58,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.49142103851321,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+58,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.01324621962684,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+59,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+59,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+59,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.7677127671966,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+59,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,72.38953794831022,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+60,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+60,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+60,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.04401215723246,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+60,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.56583733834609,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+61,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+61,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+61,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.92032037621868,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+61,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.44214555733231,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+62,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+62,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+62,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.29663799851267,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+62,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.81846317962629,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+63,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+63,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+63,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.37296616860868,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+63,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.89479134972231,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+64,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+64,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+64,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.14930295217516,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+64,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.77112813328878,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+65,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+65,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+65,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.72549022454484,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+65,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.24731540565847,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+66,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+66,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+66,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.70149061303582,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+66,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.22331579414944,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+67,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+67,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+67,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.87750791670939,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+67,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.39933309782302,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+68,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+68,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+68,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.85354238356723,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+68,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.37536756468086,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+69,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+69,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+69,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,68.12959487499691,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+69,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.65142005611054,10000.0,QPSK,1/2 LDPC,12500.0,1.0,True,committed,ok,
+70,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+70,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+70,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.70566602308185,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+70,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.32749120419547,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+71,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+71,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+71,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.38175569799347,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+71,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.9035808791071,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+72,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+72,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+72,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.35786498193724,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+72,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.87969016305087,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+73,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+73,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+73,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.03399365769681,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+73,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.55581883881044,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+74,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+74,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+74,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.6101425351329,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+74,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.13196771624652,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+75,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+75,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+75,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.48631220708819,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+75,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.10813738820181,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+76,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+76,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+76,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.06250250465777,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+76,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.6843276857714,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+77,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+77,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+77,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.33871446048775,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+77,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.86053964160138,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+78,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+78,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+78,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.51494814085274,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+78,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,71.03677332196636,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+79,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+79,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+79,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.39120360708282,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+79,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.91302878819644,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+80,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+80,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+80,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.96748161144279,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+80,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.48930679255642,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+81,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+81,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+81,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.1437823879906,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+81,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.76560756910425,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+82,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+82,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+82,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,67.12010667067199,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+82,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.64193185178561,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+83,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+83,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+83,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.39645449097486,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+83,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.91827967208849,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+84,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+84,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+84,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.5728258760098,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+84,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.09465105712343,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+85,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+85,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+85,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.34922153339954,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+85,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.87104671451317,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+86,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+86,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+86,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.72564197884185,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+86,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.24746715995548,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+87,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+87,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+87,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.10208696834582,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+87,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.72391214945944,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+88,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+88,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+88,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.9785574357625,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+88,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.50038261687612,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+89,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+89,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+89,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.45505306525737,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+89,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.976878246371,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+90,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+90,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+90,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.63157452269752,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+90,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.15339970381115,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+91,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+91,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+91,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.5081222926076,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+91,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,70.02994747372122,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+92,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+92,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+92,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.18469610143211,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+92,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.70652128254574,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+93,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+93,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+93,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.1612968424609,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+93,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.78312202357452,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+94,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+94,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+94,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.4379244801869,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+94,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.05974966130051,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+95,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+95,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+95,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.61457897583867,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+95,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.1364041569523,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+96,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+96,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+96,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,66.09126094878283,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+96,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.61308612989646,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+97,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+97,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+97,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.86797054578884,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+97,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.38979572690246,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+98,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+98,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+98,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.34470837117647,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+98,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.8665335522901,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+99,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+99,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+99,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.92147436297006,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+99,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.44329954408369,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+100,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+100,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+100,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.69826845637763,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+100,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.32009363749128,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+101,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+101,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+101,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.5750912348407,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+101,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.09691641595433,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+102,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+102,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+102,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.1519431220288,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+102,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.67376830314242,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+103,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+103,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+103,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.92882378834662,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+103,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.45064896946025,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+104,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+104,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+104,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.80573404652324,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+104,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.32755922763687,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+105,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+105,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+105,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.48267350836656,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+105,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,69.00449868948019,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+106,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+106,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+106,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.15964297315674,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+106,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.78146815427036,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+107,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+107,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+107,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.23664209204247,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+107,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.8584672731561,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+108,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+108,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+108,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.213671261775,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+108,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.73549644288863,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+109,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+109,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+109,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,65.29073101274392,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+109,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.81255619385755,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+110,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+110,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+110,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.3678212325469,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+110,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.88964641366053,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+111,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+111,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+111,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.944941806847794,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+111,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.46676698796142,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+112,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+112,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+112,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.62209324832827,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+112,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.1439184294419,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+113,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+113,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+113,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.49927563764652,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+113,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.12110081876017,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+114,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+114,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+114,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.47648947518252,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+114,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.09831465629614,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+115,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+115,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+115,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.55373462883736,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+115,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.07555980995099,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+116,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+116,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+116,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.63101096493219,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,unreserved_beam_readonly,ok,
+116,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,68.15283614604581,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+117,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+117,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+117,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.508319214748695,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+117,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.03014439586232,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+118,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+118,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+118,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.98565898814837,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+118,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.507484169262,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+119,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+119,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+119,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.36303063513628,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+119,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.88485581624991,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+120,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+120,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+120,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.94043462277881,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+120,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.46225980389244,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+121,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+121,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+121,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.71787079773608,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+121,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.33969597884973,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+122,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+122,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+122,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.19533900548086,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+122,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.71716418659449,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+123,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+123,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+123,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,64.2728399441383,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+123,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.79466512525192,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+124,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+124,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+124,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.25037320488019,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+124,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.77219838599382,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+125,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+125,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+125,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.12793911546095,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+125,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.64976429657457,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+126,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+126,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+126,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.5055381123712,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+126,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.0273632934848,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+127,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+127,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+127,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.58317002343833,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+127,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.10499520455195,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+128,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+128,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+128,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.96083467565862,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+128,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.58265985677224,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+129,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+129,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+129,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.33853273651616,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+129,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.96035791762978,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+130,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+130,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+130,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.81626378088896,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+130,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.33808896200259,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+131,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+131,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+131,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.69402811634765,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+131,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.21585329746122,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+132,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+132,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+132,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.37182615132366,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+132,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.89365133243729,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+133,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+133,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+133,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.34965769701748,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+133,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.8714828781311,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+134,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+134,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+134,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.72752256410601,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+134,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.24934774521964,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+135,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+135,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+135,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.105421391756835,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+135,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.62724657287046,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+136,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+136,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+136,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.48335398361576,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+136,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,67.00517916472938,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+137,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+137,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+137,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.16131990034452,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+137,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.78314508145814,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+138,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+138,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+138,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.43932025324972,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+138,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.96114543436335,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+139,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+139,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+139,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.11735459603372,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+139,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.63917977714735,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+140,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+140,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+140,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.29542272503261,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,unreserved_beam_readonly,ok,
+140,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.81724790614624,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+141,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+141,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+141,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,63.17352525323284,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+141,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.69535043434647,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+142,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+142,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+142,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.55166197059492,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+142,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.07348715170855,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+143,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+143,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+143,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.42983266696547,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+143,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.9516578480791,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+144,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+144,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+144,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.708037702248646,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+144,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.22986288336227,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+145,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+145,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+145,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.186277341980826,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+145,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.80810252309442,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+146,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+146,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+146,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.564551128934255,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+146,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.18637631004788,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+147,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+147,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+147,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.6428596518885,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+147,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.16468483300213,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+148,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+148,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+148,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.72120268885038,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+148,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.24302786996401,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+149,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+149,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+149,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.09958001795587,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+149,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.6214051990695,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+150,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+150,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+150,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.277992216567156,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+150,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.79981739768078,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+151,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+151,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+151,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.55643881853416,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+151,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,66.07826399964779,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+152,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+152,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+152,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.13492007458572,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+152,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.65674525569932,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+153,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+153,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+153,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,62.4134363120306,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+153,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.93526149314422,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+154,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+154,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+154,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.09198729850468,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+154,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.7138124796183,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+155,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+155,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+155,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.17057306511404,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+155,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.79239824622766,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+156,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+156,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+156,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.74919337828925,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+156,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.27101855940285,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+157,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+157,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+157,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.02784879040814,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+157,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.54967397152177,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+158,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+158,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+158,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.40653882624838,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+158,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.928364007362,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+159,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+159,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+159,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.1852637215967,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+159,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.70708890271032,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+160,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+160,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+160,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.364023781753076,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+160,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.8858489628667,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+161,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+161,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+161,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.94281876405125,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+161,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.46464394516488,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+162,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+162,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+162,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.721648426386196,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+162,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.24347360749982,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+163,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+163,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+163,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.9005133014378,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+163,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.42233848255142,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+164,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+164,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+164,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.67941314266446,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+164,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.30123832377808,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+165,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+165,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+165,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.858347960998174,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+165,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.4801731421118,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+166,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+166,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+166,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.437317275011,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+166,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.05914245612462,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+167,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+167,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+167,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.51632207404214,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+167,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,65.03814725515576,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+168,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+168,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+168,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.995361872210054,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+168,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.51718705332368,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+169,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+169,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+169,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.77443641903153,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+169,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.29626160014516,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+170,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+170,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+170,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.15354622601694,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+170,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.67537140713057,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+171,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+171,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+171,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,61.032691038738506,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+171,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.55451621985213,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+172,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+172,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+172,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.41187060359488,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+172,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.933695784708476,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+173,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+173,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+173,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.991085423575726,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+173,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.51291060468935,2000.0,QPSK,1/2 LDPC,2500.0,1.0,True,committed,ok,
+174,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+174,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+174,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.57033500946727,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+174,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.09216019058087,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+175,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+175,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+175,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.04961981956893,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+175,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.67144500068258,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+176,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+176,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+176,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.82893936435164,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+176,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.45076454546526,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+177,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+177,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+177,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.90829413593207,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+177,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.53011931704569,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+178,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+178,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+178,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.68768387345338,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+178,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.20950905456701,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+179,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+179,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+179,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.86710831704457,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+179,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.3889334981582,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+180,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+180,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+180,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.846567951008495,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+180,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.36839313212212,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+181,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+181,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+181,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.62606251214268,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+181,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.14788769325631,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+182,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+182,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+182,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.805591508943195,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+182,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.32741669005682,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+183,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+183,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+183,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.485155877181626,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+183,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.00698105829525,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+184,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+184,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+184,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.364755121873884,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+184,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.886580302987454,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+185,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+185,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+185,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.64438922358346,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+185,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,64.16621440469709,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+186,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+186,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+186,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.32405791743116,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+186,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.84588309854479,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+187,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+187,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+187,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.10376167057581,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+187,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.72558685168943,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+188,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+188,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+188,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.983500215187206,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+188,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.60532539630083,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+189,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+189,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+189,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.163273057503915,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+189,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.785098238617536,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+190,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+190,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+190,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.54308111227101,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+190,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.06490629338464,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+191,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+191,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+191,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.92292388260043,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+191,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.444749063714056,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+192,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+192,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+192,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.00280110022422,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+192,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.524626281337845,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+193,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+193,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+193,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.682713218714696,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+193,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.20453839982832,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+194,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+194,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+194,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.76265996713957,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+194,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.28448514825317,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+195,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+195,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+195,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.542641075817215,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+195,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.06446625693084,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+196,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+196,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+196,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,60.122656767063916,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+196,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.64448194817754,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+197,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+197,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+197,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.50270721863504,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+197,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.024532399748665,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+198,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+198,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+198,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.482791934463364,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+198,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.00461711557699,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+199,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+199,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+199,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.96291135547435,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+199,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.484736536587974,1000.0,π/4-DQPSK,1/2 LDPC,1250.0,1.0,True,committed,ok,
+200,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+200,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+200,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.34306520834744,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+200,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.96489038946106,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+201,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+201,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+201,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.52325322108828,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+201,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.145078402201875,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+202,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+202,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+202,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.60347560576764,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+202,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.22530078688126,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+203,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+203,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+203,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.583732534156184,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+203,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,63.10555771526981,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+204,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+204,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+204,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.864023510160706,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+204,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.385848691274305,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+205,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+205,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+205,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.344348962911795,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,unreserved_beam_readonly,ok,
+205,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.86617414402542,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+206,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+206,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+206,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.72470861734382,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+206,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.24653379845745,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+207,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+207,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+207,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.305102199777366,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+207,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.82692738089099,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+208,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+208,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+208,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.98552991286323,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+208,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.5073550939768,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+209,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+209,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+209,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.96599169157213,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+209,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.487816872685755,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+210,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+210,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+210,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.746487734598816,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+210,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.26831291571244,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+211,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+211,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+211,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,59.32701776585759,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+211,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.84884294697116,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+212,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+212,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+212,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.40758151069815,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+212,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.929406691811806,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+213,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+213,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+213,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.38817938374348,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+213,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.91000456485713,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+214,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+214,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+214,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.26881088955912,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+214,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.79063607067275,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+215,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+215,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+215,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.54947619123686,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+215,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.171301372350484,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+216,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+216,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+216,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.230175479046835,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+216,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.852000660160485,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+217,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+217,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+217,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.01090824896971,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+217,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.632733430083334,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+218,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+218,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+218,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.09167490720219,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+218,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.71350008831581,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+219,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+219,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+219,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.67247495950073,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+219,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,62.19430014061436,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+220,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+220,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+220,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.553308565239206,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+220,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.07513374635283,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+221,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+221,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+221,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.53417590818478,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+221,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.056001089298405,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+222,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+222,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+222,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.415076486629886,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+222,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.93690166774351,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+223,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+223,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+223,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.596010698796135,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+223,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.11783587990976,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+224,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+224,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+224,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.87697805194452,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+224,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.398803233058146,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+225,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+225,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+225,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.05797870202824,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+225,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.579803883141864,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+226,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+226,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+226,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.33901282675049,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+226,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.86083800786412,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+227,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+227,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+227,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.820079926958414,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+227,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.34190510807204,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+228,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+228,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+228,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.30118039332456,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+228,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.823005574438184,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+229,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+229,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+229,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.282313734887396,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+229,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.80413891600102,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+230,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+230,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+230,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.363480104463434,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+230,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.88530528557706,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+231,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+231,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+231,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.14467967408993,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+231,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.666504855203556,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+232,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+232,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+232,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.125911947392495,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+232,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.64773712850612,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+233,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+233,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+233,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,58.107177095235954,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+233,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.729002276349576,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+234,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+234,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+234,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.88847526663346,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+234,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.51030044774711,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+235,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+235,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+235,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.36980597357308,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+235,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.99163115468673,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+236,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+236,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+236,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.45116959545095,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+236,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.07299477656457,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+237,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+237,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+237,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.73256563886227,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+237,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.254390819975896,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+238,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+238,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+238,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.91399426952546,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+238,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.43581945063909,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+239,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+239,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+239,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.095455417611106,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+239,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.617280598724676,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+240,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+240,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+240,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.27694924588684,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+240,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.79877442700047,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+241,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+241,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+241,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.55847547866054,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+241,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.08030065977417,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+242,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+242,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+242,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.74003384183936,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+242,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.26185902295299,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+243,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+243,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+243,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.12162449632791,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+243,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.64344967744154,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+244,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+244,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+244,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.40324737222613,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+244,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.92507255333976,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+245,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+245,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+245,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.48490262762007,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+245,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,61.0067278087337,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+246,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+246,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+246,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.06658977487436,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+246,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.588414955987986,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+247,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+247,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+247,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.148308971269216,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+247,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.67013415238284,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+248,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+248,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+248,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.130060358864796,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+248,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.651885539978394,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+249,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+249,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+249,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.1118434565081,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+249,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.633668637621696,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+250,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+250,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+250,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.89365862596509,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+250,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.415483807078715,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+251,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+251,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+251,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.67550517624778,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+251,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.19733035736141,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+252,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+252,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+252,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,57.057383880639236,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+252,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.57920906175286,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+253,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+253,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+253,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.239294049222195,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+253,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.76111923033582,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+254,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+254,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+254,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.02123603916016,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+254,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.64306122027381,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+255,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+255,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+255,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.20320957771469,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+255,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.82503475882831,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+256,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+256,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+256,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.48521418863422,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+256,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.10703936974784,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+257,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+257,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+257,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.567250636343914,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+257,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.189075817457535,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+258,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+258,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+258,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.849318236113845,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+258,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.471143417227466,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+259,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+259,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+259,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.53141733960183,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+259,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,60.05324252071546,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+260,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+260,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+260,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.21354726514829,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+260,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.73537244626192,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+261,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+261,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+261,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.6957087702898,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+261,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.217533951403425,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+262,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+262,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+262,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.77790138005108,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+262,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.299726561164704,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+263,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+263,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+263,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.66012482525389,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+263,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.181950006367515,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+264,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+264,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+264,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.44237945230199,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+264,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.96420463341562,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+265,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+265,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+265,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.52466458484102,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+265,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.04648976595465,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+266,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+266,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+266,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.406980972035,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+266,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.92880615314863,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+267,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+267,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+267,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.58932814205045,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+267,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.111153323164075,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+268,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+268,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+268,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.37170582724025,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+268,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.893531008353875,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+269,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+269,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+269,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.75411436899256,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+269,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.275939550106216,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+270,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+270,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+270,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.03655309632748,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+270,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.55837827744111,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+271,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+271,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+271,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.11902275028555,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+271,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.64084793139918,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+272,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+272,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+272,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.10152286227546,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+272,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.623348043389086,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+273,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+273,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+273,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.384053166292745,256.0,4FSK,1/4 LDPC,640.0,1.0,True,unreserved_beam_readonly,ok,
+273,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.90587834740637,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+274,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+274,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+274,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.06661399893105,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+274,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.58843918004467,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+275,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+275,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+275,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.74920469464027,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+275,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.27102987575387,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+276,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+276,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+276,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.731825986571664,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+276,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.25365116768526,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+277,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+277,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+277,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,56.01447740946881,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+277,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.53630259058244,512.0,4FSK,1/4 LDPC,1280.0,1.0,True,committed,ok,
+278,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+278,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+278,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.6971586990617,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+278,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.21898388017533,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+279,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+279,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+279,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.1798701873615,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+279,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.70169536847513,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+280,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+280,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+280,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.06261141209268,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+280,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.584436593206306,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+281,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+281,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+281,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.74538250532791,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+281,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.26720768644154,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+282,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+282,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+282,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.92818359863429,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+282,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.55000877974794,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+283,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+283,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+283,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.01101423175905,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+283,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.6328394128727,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+284,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+284,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+284,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.69387473232334,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+284,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.31569991343696,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+285,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+285,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+285,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.17676483739689,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+285,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.79859001851051,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+286,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+286,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+286,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.659684090073,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+286,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,59.28150927118662,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+287,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+287,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+287,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.84263320691858,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+287,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.4644583880322,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+288,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+288,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+288,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.02561173026086,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+288,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.647436911374484,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+289,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+289,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+289,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.30861939993932,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+289,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.830444581052944,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+290,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+290,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+290,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.39165653854107,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+290,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.9134817196547,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+291,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+291,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+291,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.17472288548109,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+291,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.696548066594715,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+292,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+292,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+292,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.35781818177489,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+292,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.879643362888515,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+293,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+293,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+293,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,55.34094255416781,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+293,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.86276773528144,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+294,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+294,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+294,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.22409613042626,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+294,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.74592131153989,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+295,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+295,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+295,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,53.907278459035865,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+295,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.42910364014949,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+296,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+296,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+296,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.49048985779592,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+296,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.01231503890955,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+297,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+297,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+297,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.173730068548,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+297,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.69555524966162,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+298,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+298,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+298,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.756999025274695,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+298,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,58.27882420638832,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,
+299,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,uplink,,,,,,,,,,,,not_applicable,not_applicable
+299,GroundStation_1_2,Flying_Terminal_5,source,GroundStation_1_2,downlink,,,,,,,,,,,,not_applicable,not_applicable
+299,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,uplink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_RxBeam_5,54.24029647181692,128.0,4FSK,1/4 LDPC,320.0,1.0,True,unreserved_beam_readonly,ok,
+299,GroundStation_1_2,Flying_Terminal_5,target,Flying_Terminal_5,downlink,LEO_Tilted_5_1,XW,LEO_Tilted_5_1_TxBeam_0,57.762121652930546,256.0,4FSK,1/4 LDPC,640.0,1.0,True,committed,ok,

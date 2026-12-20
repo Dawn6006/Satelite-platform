@@ -1,0 +1,77 @@
+﻿# 默认参数设置 · 节点配置 · 全1示例（UTF-8）
+# 仅用于「节点配置」。保留 [terminal] 和字段名，修改等号右边的值。
+# 数值按界面所示单位填写。parameter 为参数配置，default 为默认天线模型，import 为导入文件。
+# 选择 import 时请填写对应的 _file。其他模式忽略该路径。
+# 路径从 app 下的 Input_Files 或 Source_Files 开始，不加引号。位置和方向图填单个 CSV。
+# 飞行轨迹填写 CSV 文件夹。本页只导入节点数据，点击“参数配置”时按仿真时间生成轨迹和姿态。
+# 示例轨迹覆盖 0 至 600 秒。飞行节点和测控站仅支持 import。
+
+[terminal]
+# 选择配置方式和文件
+# 飞行节点 · 位置配置（仅 import）
+flying_position_mode = import
+flying_trajectory_file = Input_Files/Terminal/Flying_Terminal/Trajectory
+# 固定节点 · 位置配置（parameter / import）
+fixed_position_mode = import
+fixed_trajectory_file = Input_Files/Terminal/Fixed_Terminal/Ground_Terminals_Position.csv
+# 测控站 · 位置配置（仅 import）
+ttc_position_mode = import
+ttc_position_file = Input_Files/Terminal/TTC_Station/TTC_Stations_Position.csv
+# 系统1 · 天线（default / import）
+system1_antenna_mode = import
+system1_antenna_pattern_file = Input_Files/Terminal/Antenna_Pattern/System1/Pattern.csv
+# 系统2 · 天线（default / import）
+system2_antenna_mode = default
+system2_antenna_pattern_file = Input_Files/Terminal/Antenna_Pattern/System2/Pattern.csv
+# 系统3 · 天线（default / import）
+system3_antenna_mode = default
+system3_antenna_pattern_file = Input_Files/Terminal/Antenna_Pattern/System3/Pattern.csv
+# 系统4 · 天线（default / import）
+system4_antenna_mode = default
+system4_antenna_pattern_file = Input_Files/Terminal/Antenna_Pattern/System4/Pattern.csv
+
+# 参数值（飞行轨迹由 CSV 提供，固定节点选择 parameter 时使用经纬度范围）
+# 固定节点 · 固定节点数量
+fixed_terminal_count = 1
+# 飞行节点 · 飞行节点数量
+flying_terminal_count = 1
+# 测控站 · 测控站数量
+ttc_station_count = 1
+# 固定节点 · 经度下限（°）
+fixed_longitude_range_min = 1
+# 固定节点 · 经度上限（°）
+fixed_longitude_range_max = 1
+# 固定节点 · 纬度下限（°）
+fixed_latitude_range_min = 1
+# 固定节点 · 纬度上限（°）
+fixed_latitude_range_max = 1
+# 固定节点 · 波束扫描范围（°）
+fixed_beam_scan_range = 1
+# 飞行节点 · 波束扫描范围（°）
+flying_beam_scan_range = 1
+# 测控站 · 波束扫描范围（°）
+ttc_beam_scan_range = 1
+# 系统1 · 最大EIRP（dBW）
+system1_antenna_max_eirp = 1
+# 系统1 · 最大G/T（dB/K）
+system1_antenna_max_gt = 1
+# 系统1 · 波束宽度（°）
+system1_antenna_beam_width = 1
+# 系统2 · 最大EIRP（dBW）
+system2_antenna_max_eirp = 1
+# 系统2 · 最大G/T（dB/K）
+system2_antenna_max_gt = 1
+# 系统2 · 波束宽度（°）
+system2_antenna_beam_width = 1
+# 系统3 · 最大EIRP（dBW）
+system3_antenna_max_eirp = 1
+# 系统3 · 最大G/T（dB/K）
+system3_antenna_max_gt = 1
+# 系统3 · 波束宽度（°）
+system3_antenna_beam_width = 1
+# 系统4 · 最大EIRP（dBW）
+system4_antenna_max_eirp = 1
+# 系统4 · 最大G/T（dB/K）
+system4_antenna_max_gt = 1
+# 系统4 · 波束宽度（°）
+system4_antenna_beam_width = 1

@@ -1,0 +1,155 @@
+﻿# 默认参数设置 · dgxw系统 · 默认参数（UTF-8）
+# 仅用于「dgxw系统」。保留 [system4] 和字段名，修改等号右边的值。
+# 数值按界面所示单位填写。parameter 为参数配置，default 为默认天线模型，import 为导入文件。
+# 选择 import 时请填写对应的 _file。其他模式忽略该路径。
+# 路径从 app 下的 Input_Files 或 Source_Files 开始，不加引号。位置和方向图填单个 CSV。
+# 星历填写 TLE 文件夹，文件数量必须和卫星数量匹配。自定义地面站天线需提供方向图文件。
+
+[system4]
+# 选择配置方式和文件
+# 极轨 · 位置或轨道（parameter / import）
+polar_position_mode = import
+polar_ephemeris_file = Input_Files/Scenario_Preset_Data/Full/System/System4/LEO_Polar/Ephemeris
+# 极轨 · 业务波束 · 天线（default / import）
+polar_business_antenna_mode = default
+polar_business_antenna_pattern_file = Input_Files/System/System4/LEO_Polar/Business_Beam/Antenna_Pattern/Pattern.csv
+# 极轨 · 信令波束 · 天线（default / import）
+polar_signaling_antenna_mode = default
+polar_signaling_antenna_pattern_file = Input_Files/System/System4/LEO_Polar/Signaling_Beam/Antenna_Pattern/Pattern.csv
+# 倾斜轨 · 位置或轨道（parameter / import）
+tilted_position_mode = parameter
+tilted_ephemeris_file = Input_Files/Scenario_Preset_Data/Full/System/System4/LEO_Tilted/Ephemeris
+# 倾斜轨 · 业务波束 · 天线（default / import）
+tilted_business_antenna_mode = default
+tilted_business_antenna_pattern_file = Input_Files/System/System4/LEO_Tilted/Business_Beam/Antenna_Pattern/Pattern.csv
+# 倾斜轨 · 信令波束 · 天线（default / import）
+tilted_signaling_antenna_mode = default
+tilted_signaling_antenna_pattern_file = Input_Files/System/System4/LEO_Tilted/Signaling_Beam/Antenna_Pattern/Pattern.csv
+# 地面站 · 位置或轨道（parameter / import）
+ground_position_mode = import
+ground_position_file = Input_Files/Scenario_Preset_Data/Full/System/System4/Ground_Station/Position/Ground_Stations_System4_Position.csv
+# 地面站 · 天线（default / import）
+ground_antenna_mode = default
+ground_antenna_pattern_file = Input_Files/System/System4/Ground_Station/Antenna_Pattern/Pattern.csv
+
+# 参数值（含切换到参数配置时使用的备用值）
+# 极轨 · 轨道平面数量
+polar_orbit_plane_count = 1
+# 极轨 · 每个轨道平面上的卫星数量
+polar_satellite_count = 1
+# 极轨 · 半长轴（km）
+polar_semi_major_axis = 7546
+# 极轨 · 偏心率
+polar_eccentricity = 0.001
+# 极轨 · 轨道倾角（°）
+polar_inclination = 86.5
+# 极轨 · 相位因子
+polar_phase_factor = 1
+# 极轨 · 业务波束 · 发射波束数量
+polar_business_beam_tx_beam_count = 8
+# 极轨 · 业务波束 · 接收波束数量
+polar_business_beam_rx_beam_count = 8
+# 极轨 · 业务波束 · 上行载波频率（GHz）
+polar_business_beam_uplink_carrier_frequency = 30
+# 极轨 · 业务波束 · 下行载波频率（GHz）
+polar_business_beam_downlink_carrier_frequency = 20
+# 极轨 · 业务波束 · 上行带宽（MHz）
+polar_business_beam_uplink_bandwidth = 100
+# 极轨 · 业务波束 · 下行带宽（MHz）
+polar_business_beam_downlink_bandwidth = 100
+# 极轨 · 业务波束 · 最大EIRP（dBW）
+polar_business_beam_max_eirp = 34
+# 极轨 · 业务波束 · 最大G/T（dB/K）
+polar_business_beam_max_gt = -4
+# 极轨 · 业务波束 · 阵列波束宽度（°）
+polar_business_beam_beam_width = 3.5
+# 极轨 · 业务波束 · 波束扫描范围（°）
+polar_business_beam_beam_scan_range = 56
+# 极轨 · 信令波束 · 发射波束数量
+polar_signaling_beam_tx_beam_count = 2
+# 极轨 · 信令波束 · 接收波束数量
+polar_signaling_beam_rx_beam_count = 2
+# 极轨 · 信令波束 · 上行载波频率（GHz）
+polar_signaling_beam_uplink_carrier_frequency = 30
+# 极轨 · 信令波束 · 下行载波频率（GHz）
+polar_signaling_beam_downlink_carrier_frequency = 20
+# 极轨 · 信令波束 · 上行带宽（MHz）
+polar_signaling_beam_uplink_bandwidth = 100
+# 极轨 · 信令波束 · 下行带宽（MHz）
+polar_signaling_beam_downlink_bandwidth = 100
+# 极轨 · 信令波束 · 最大EIRP（dBW）
+polar_signaling_beam_max_eirp = 34
+# 极轨 · 信令波束 · 最大G/T（dB/K）
+polar_signaling_beam_max_gt = -4
+# 极轨 · 信令波束 · 阵列波束宽度（°）
+polar_signaling_beam_beam_width = 5.5
+# 极轨 · 信令波束 · 波束扫描范围（°）
+polar_signaling_beam_beam_scan_range = 56
+# 倾斜轨 · 轨道平面数量
+tilted_orbit_plane_count = 1
+# 倾斜轨 · 每个轨道平面上的卫星数量
+tilted_satellite_count = 1
+# 倾斜轨 · 半长轴（km）
+tilted_semi_major_axis = 7528
+# 倾斜轨 · 偏心率
+tilted_eccentricity = 0.001
+# 倾斜轨 · 轨道倾角（°）
+tilted_inclination = 50
+# 倾斜轨 · 相位因子
+tilted_phase_factor = 1
+# 倾斜轨 · 业务波束 · 发射波束数量
+tilted_business_beam_tx_beam_count = 8
+# 倾斜轨 · 业务波束 · 接收波束数量
+tilted_business_beam_rx_beam_count = 8
+# 倾斜轨 · 业务波束 · 上行载波频率（GHz）
+tilted_business_beam_uplink_carrier_frequency = 30
+# 倾斜轨 · 业务波束 · 下行载波频率（GHz）
+tilted_business_beam_downlink_carrier_frequency = 20
+# 倾斜轨 · 业务波束 · 上行带宽（MHz）
+tilted_business_beam_uplink_bandwidth = 100
+# 倾斜轨 · 业务波束 · 下行带宽（MHz）
+tilted_business_beam_downlink_bandwidth = 100
+# 倾斜轨 · 业务波束 · 最大EIRP（dBW）
+tilted_business_beam_max_eirp = 34
+# 倾斜轨 · 业务波束 · 最大G/T（dB/K）
+tilted_business_beam_max_gt = -4
+# 倾斜轨 · 业务波束 · 阵列波束宽度（°）
+tilted_business_beam_beam_width = 3.5
+# 倾斜轨 · 业务波束 · 波束扫描范围（°）
+tilted_business_beam_beam_scan_range = 56
+# 倾斜轨 · 信令波束 · 发射波束数量
+tilted_signaling_beam_tx_beam_count = 2
+# 倾斜轨 · 信令波束 · 接收波束数量
+tilted_signaling_beam_rx_beam_count = 2
+# 倾斜轨 · 信令波束 · 上行载波频率（GHz）
+tilted_signaling_beam_uplink_carrier_frequency = 30
+# 倾斜轨 · 信令波束 · 下行载波频率（GHz）
+tilted_signaling_beam_downlink_carrier_frequency = 20
+# 倾斜轨 · 信令波束 · 上行带宽（MHz）
+tilted_signaling_beam_uplink_bandwidth = 100
+# 倾斜轨 · 信令波束 · 下行带宽（MHz）
+tilted_signaling_beam_downlink_bandwidth = 100
+# 倾斜轨 · 信令波束 · 最大EIRP（dBW）
+tilted_signaling_beam_max_eirp = 34
+# 倾斜轨 · 信令波束 · 最大G/T（dB/K）
+tilted_signaling_beam_max_gt = -4
+# 倾斜轨 · 信令波束 · 阵列波束宽度（°）
+tilted_signaling_beam_beam_width = 5.5
+# 倾斜轨 · 信令波束 · 波束扫描范围（°）
+tilted_signaling_beam_beam_scan_range = 56
+# 地面站 · 地面站数量
+ground_station_count = 1
+# 地面站 · 最大EIRP（dBW）
+ground_antenna_max_eirp = 39
+# 地面站 · 最大G/T（dB/K）
+ground_antenna_max_gt = -1
+# 地面站 · 阵列波束宽度（°）
+ground_antenna_beam_width = 3.5
+# 地面站 · 经度下限（°）
+ground_longitude_range_min = -180
+# 地面站 · 经度上限（°）
+ground_longitude_range_max = 180
+# 地面站 · 纬度下限（°）
+ground_latitude_range_min = -90
+# 地面站 · 纬度上限（°）
+ground_latitude_range_max = 90

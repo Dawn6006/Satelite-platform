@@ -1,0 +1,96 @@
+﻿# 默认参数设置 · ggkd系统 · 默认参数（UTF-8）
+# 仅用于「ggkd系统」。保留 [system1] 和字段名，修改等号右边的值。
+# 数值按界面所示单位填写。parameter 为参数配置，default 为默认天线模型，import 为导入文件。
+# 选择 import 时请填写对应的 _file。其他模式忽略该路径。
+# 路径从 app 下的 Input_Files 或 Source_Files 开始，不加引号。位置和方向图填单个 CSV。
+# 星历填写 TLE 文件夹，文件数量必须和卫星数量匹配。自定义地面站天线需提供方向图文件。
+
+[system1]
+# 选择配置方式和文件
+# 定点卫星 · 位置或轨道（parameter / import）
+geo_position_mode = parameter
+geo_ephemeris_file = Input_Files/Scenario_Preset_Data/Full/System/System1/GEO_Satellite/Ephemeris
+# 业务波束 · 天线（default / import）
+business_antenna_mode = import
+business_antenna_pattern_file = Input_Files/System/System1/GEO_Satellite/Business_Beam/Antenna_Pattern/Pattern.csv
+# 信令波束 · 天线（default / import）
+signaling_antenna_mode = default
+signaling_antenna_pattern_file = Input_Files/System/System1/GEO_Satellite/Signaling_Beam/Antenna_Pattern/Pattern.csv
+# 地面站 · 位置或轨道（parameter / import）
+ground_position_mode = import
+ground_position_file = Input_Files/Scenario_Preset_Data/Full/System/System1/Ground_Station/Position/Ground_Stations_System1_Position.csv
+# 地面站 · 天线（default / import）
+ground_antenna_mode = default
+ground_antenna_pattern_file = Input_Files/System/System1/Ground_Station/Antenna_Pattern/Pattern.csv
+
+# 参数值（含切换到参数配置时使用的备用值）
+# 定点卫星 · 卫星数量（0 至 6，参数模式按数量依次取下方经度，东经 0 至 360 度）
+geo_satellite_count = 1
+# 定点卫星 · 卫星1经度（°）
+geo_satellite1_longitude = 120
+# 定点卫星 · 卫星2经度（°）
+geo_satellite2_longitude = 0
+# 定点卫星 · 卫星3经度（°）
+geo_satellite3_longitude = 240
+# 定点卫星 · 卫星4经度（°）
+geo_satellite4_longitude = 0
+# 定点卫星 · 卫星5经度（°）
+geo_satellite5_longitude = 0
+# 定点卫星 · 卫星6经度（°）
+geo_satellite6_longitude = 0
+# 业务波束 · 发射波束数量
+business_beam_tx_beam_count = 4
+# 业务波束 · 接收波束数量
+business_beam_rx_beam_count = 8
+# 业务波束 · 上行载波频率（GHz）
+business_beam_uplink_carrier_frequency = 30
+# 业务波束 · 下行载波频率（GHz）
+business_beam_downlink_carrier_frequency = 20
+# 业务波束 · 上行带宽（MHz）
+business_beam_uplink_bandwidth = 100
+# 业务波束 · 下行带宽（MHz）
+business_beam_downlink_bandwidth = 100
+# 业务波束 · 最大EIRP（dBW）
+business_beam_max_eirp = 57
+# 业务波束 · 最大G/T（dB/K）
+business_beam_max_gt = 10
+# 业务波束 · 阵列波束宽度（°）
+business_beam_beam_width = 2
+# 业务波束 · 波束扫描范围（°）
+business_beam_beam_scan_range = 8.5
+# 信令波束 · 发射波束数量
+signaling_beam_tx_beam_count = 2
+# 信令波束 · 接收波束数量
+signaling_beam_rx_beam_count = 2
+# 信令波束 · 上行载波频率（GHz）
+signaling_beam_uplink_carrier_frequency = 30
+# 信令波束 · 下行载波频率（GHz）
+signaling_beam_downlink_carrier_frequency = 20
+# 信令波束 · 上行带宽（MHz）
+signaling_beam_uplink_bandwidth = 100
+# 信令波束 · 下行带宽（MHz）
+signaling_beam_downlink_bandwidth = 100
+# 信令波束 · 最大EIRP（dBW）
+signaling_beam_max_eirp = 34.5
+# 信令波束 · 最大G/T（dB/K）
+signaling_beam_max_gt = -14
+# 信令波束 · 阵列波束宽度（°）
+signaling_beam_beam_width = 2
+# 信令波束 · 波束扫描范围（°）
+signaling_beam_beam_scan_range = 8.5
+# 地面站 · 地面站数量
+ground_station_count = 1
+# 地面站 · 最大EIRP（dBW）
+ground_antenna_max_eirp = 39
+# 地面站 · 最大G/T（dB/K）
+ground_antenna_max_gt = -1
+# 地面站 · 阵列波束宽度（°）
+ground_antenna_beam_width = 3.5
+# 地面站 · 经度下限（°）
+ground_longitude_range_min = -180
+# 地面站 · 经度上限（°）
+ground_longitude_range_max = 180
+# 地面站 · 纬度下限（°）
+ground_latitude_range_min = -90
+# 地面站 · 纬度上限（°）
+ground_latitude_range_max = 90

@@ -1,0 +1,2 @@
+﻿Simulation_Start_Time,Simulation_End_Time,Terminal_Type,Terminal_ID,Segment_ID,Link_Status,Start_Time,End_Time,Duration,Serving_Satellite_ID,Serving_Downlink_Tx_Beam_ID,Serving_Uplink_Rx_Beam_ID,Change_Type,Signaling_Downlink_Tx_Beam_ID,Signaling_Uplink_Rx_Beam_ID
+0.0,300.0,Fixed_Terminal,Fixed_Terminal_0,1,linked,0.0,300.0,300.0,GEO_1_2,GEO_1_2_TxBeam_0,GEO_1_2_RxBeam_0,initial_access,GEO_1_2_TxBeam_4,GEO_1_2_RxBeam_8

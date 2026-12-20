@@ -1,0 +1,25 @@
+{
+  "star_ground": [
+    {
+      "from": "Flying_Terminal_1",
+      "to": "GEO_1_1",
+      "intervals": [
+        [
+          0,
+          299
+        ]
+      ]
+    },
+    {
+      "from": "GEO_1_1",
+      "to": "Flying_Terminal_4",
+      "intervals": [
+        [
+          0,
+          299
+        ]
+      ]
+    }
+  ],
+  "inter_satellite": []
+}

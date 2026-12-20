@@ -1,0 +1,1201 @@
+﻿time_s,system_id,satellite_id,elevation_deg,signaling_uplink_c_n0_db_hz,signaling_uplink_max_information_rate_kbps,signaling_uplink_modulation,signaling_uplink_coding,signaling_uplink_failure_reason,signaling_downlink_c_n0_db_hz,signaling_downlink_max_information_rate_kbps,signaling_downlink_modulation,signaling_downlink_coding,signaling_downlink_failure_reason,service_uplink_c_n0_db_hz,service_uplink_max_information_rate_kbps,service_uplink_modulation,service_uplink_coding,service_uplink_failure_reason,service_downlink_c_n0_db_hz,service_downlink_max_information_rate_kbps,service_downlink_modulation,service_downlink_coding,service_downlink_failure_reason
+0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+0,WB1,GEO_1_1,35.85978167005981,34.19461245096778,,,,eb_n0_below_demodulation_threshold,46.21643763208141,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245096778,256.0,4FSK,1/4 LDPC,,68.71643763208141,2000.0,QPSK,1/2 LDPC,
+0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+1.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+1.0,WB1,GEO_1_1,35.85978167054264,34.19461245097682,,,,eb_n0_below_demodulation_threshold,46.21643763209045,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245097682,256.0,4FSK,1/4 LDPC,,68.71643763209045,2000.0,QPSK,1/2 LDPC,
+1.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+1.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+2.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+2.0,WB1,GEO_1_1,35.85978167102549,34.19461245098586,,,,eb_n0_below_demodulation_threshold,46.216437632099485,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245098586,256.0,4FSK,1/4 LDPC,,68.71643763209948,2000.0,QPSK,1/2 LDPC,
+2.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+2.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+3.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+3.0,WB1,GEO_1_1,35.85978167150832,34.19461245099495,,,,eb_n0_below_demodulation_threshold,46.21643763210855,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245099495,256.0,4FSK,1/4 LDPC,,68.71643763210858,2000.0,QPSK,1/2 LDPC,
+3.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+3.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+4.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+4.0,WB1,GEO_1_1,35.859781671991186,34.19461245100399,,,,eb_n0_below_demodulation_threshold,46.21643763211762,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245100399,256.0,4FSK,1/4 LDPC,,68.71643763211762,2000.0,QPSK,1/2 LDPC,
+4.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+4.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+5.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+5.0,WB1,GEO_1_1,35.85978167247402,34.19461245101303,,,,eb_n0_below_demodulation_threshold,46.21643763212663,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245101303,256.0,4FSK,1/4 LDPC,,68.71643763212666,2000.0,QPSK,1/2 LDPC,
+5.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+5.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+6.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+6.0,WB1,GEO_1_1,35.85978167295686,34.19461245102207,,,,eb_n0_below_demodulation_threshold,46.216437632135694,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245102207,256.0,4FSK,1/4 LDPC,,68.7164376321357,2000.0,QPSK,1/2 LDPC,
+6.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+6.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+7.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+7.0,WB1,GEO_1_1,35.85978167343971,34.194612451031105,,,,eb_n0_below_demodulation_threshold,46.21643763214473,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451031105,256.0,4FSK,1/4 LDPC,,68.71643763214473,2000.0,QPSK,1/2 LDPC,
+7.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+7.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+8.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+8.0,WB1,GEO_1_1,35.859781673922555,34.19461245104014,,,,eb_n0_below_demodulation_threshold,46.21643763215377,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245104014,256.0,4FSK,1/4 LDPC,,68.71643763215377,2000.0,QPSK,1/2 LDPC,
+8.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+8.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+9.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+9.0,WB1,GEO_1_1,35.859781674405404,34.19461245104924,,,,eb_n0_below_demodulation_threshold,46.21643763216284,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245104924,256.0,4FSK,1/4 LDPC,,68.71643763216287,2000.0,QPSK,1/2 LDPC,
+9.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+9.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+10.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+10.0,WB1,GEO_1_1,35.85978167488825,34.194612451058276,,,,eb_n0_below_demodulation_threshold,46.2164376321719,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451058276,256.0,4FSK,1/4 LDPC,,68.7164376321719,2000.0,QPSK,1/2 LDPC,
+10.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+10.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+11.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+11.0,WB1,GEO_1_1,35.85978167537111,34.194612451067314,,,,eb_n0_below_demodulation_threshold,46.21643763218094,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451067314,256.0,4FSK,1/4 LDPC,,68.71643763218094,2000.0,QPSK,1/2 LDPC,
+11.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+11.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+12.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+12.0,WB1,GEO_1_1,35.859781675853974,34.19461245107635,,,,eb_n0_below_demodulation_threshold,46.21643763218998,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245107635,256.0,4FSK,1/4 LDPC,,68.71643763218998,2000.0,QPSK,1/2 LDPC,
+12.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+12.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+13.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+13.0,WB1,GEO_1_1,35.85978167633681,34.19461245108539,,,,eb_n0_below_demodulation_threshold,46.21643763219902,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245108539,256.0,4FSK,1/4 LDPC,,68.71643763219902,2000.0,QPSK,1/2 LDPC,
+13.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+13.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+14.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+14.0,WB1,GEO_1_1,35.85978167681969,34.194612451094486,,,,eb_n0_below_demodulation_threshold,46.216437632208084,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451094486,256.0,4FSK,1/4 LDPC,,68.71643763220811,2000.0,QPSK,1/2 LDPC,
+14.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+14.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+15.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+15.0,WB1,GEO_1_1,35.85978167730256,34.194612451103524,,,,eb_n0_below_demodulation_threshold,46.21643763221715,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451103524,256.0,4FSK,1/4 LDPC,,68.71643763221715,2000.0,QPSK,1/2 LDPC,
+15.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+15.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+16.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+16.0,WB1,GEO_1_1,35.85978167778541,34.19461245111256,,,,eb_n0_below_demodulation_threshold,46.21643763222619,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245111256,256.0,4FSK,1/4 LDPC,,68.71643763222619,2000.0,QPSK,1/2 LDPC,
+16.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+16.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+17.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+17.0,WB1,GEO_1_1,35.85978167826828,34.1946124511216,,,,eb_n0_below_demodulation_threshold,46.21643763223523,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124511216,256.0,4FSK,1/4 LDPC,,68.71643763223523,2000.0,QPSK,1/2 LDPC,
+17.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+17.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+18.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+18.0,WB1,GEO_1_1,35.85978167875116,34.194612451130695,,,,eb_n0_below_demodulation_threshold,46.21643763224429,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451130695,256.0,4FSK,1/4 LDPC,,68.71643763224432,2000.0,QPSK,1/2 LDPC,
+18.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+18.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+19.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+19.0,WB1,GEO_1_1,35.859781679234025,34.19461245113973,,,,eb_n0_below_demodulation_threshold,46.2164376322533,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245113973,256.0,4FSK,1/4 LDPC,,68.7164376322533,2000.0,QPSK,1/2 LDPC,
+19.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+19.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+20.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+20.0,WB1,GEO_1_1,35.85978167971689,34.19461245114877,,,,eb_n0_below_demodulation_threshold,46.21643763226237,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245114877,256.0,4FSK,1/4 LDPC,,68.7164376322624,2000.0,QPSK,1/2 LDPC,
+20.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+20.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+21.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+21.0,WB1,GEO_1_1,35.85978168019976,34.19461245115781,,,,eb_n0_below_demodulation_threshold,46.216437632271436,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245115781,256.0,4FSK,1/4 LDPC,,68.71643763227144,2000.0,QPSK,1/2 LDPC,
+21.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+21.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+22.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+22.0,WB1,GEO_1_1,35.85978168068261,34.194612451166904,,,,eb_n0_below_demodulation_threshold,46.2164376322805,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451166904,256.0,4FSK,1/4 LDPC,,68.71643763228053,2000.0,QPSK,1/2 LDPC,
+22.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+22.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+23.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+23.0,WB1,GEO_1_1,35.85978168116552,34.194612451175885,,,,eb_n0_below_demodulation_threshold,46.21643763228951,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451175885,256.0,4FSK,1/4 LDPC,,68.71643763228951,2000.0,QPSK,1/2 LDPC,
+23.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+23.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+24.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+24.0,WB1,GEO_1_1,35.85978168164839,34.19461245118498,,,,eb_n0_below_demodulation_threshold,46.21643763229858,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245118498,256.0,4FSK,1/4 LDPC,,68.71643763229861,2000.0,QPSK,1/2 LDPC,
+24.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+24.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+25.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+25.0,WB1,GEO_1_1,35.859781682131256,34.19461245119402,,,,eb_n0_below_demodulation_threshold,46.216437632307645,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245119402,256.0,4FSK,1/4 LDPC,,68.71643763230765,2000.0,QPSK,1/2 LDPC,
+25.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+25.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+26.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+26.0,WB1,GEO_1_1,35.85978168261415,34.19461245120306,,,,eb_n0_below_demodulation_threshold,46.21643763231668,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245120306,256.0,4FSK,1/4 LDPC,,68.71643763231668,2000.0,QPSK,1/2 LDPC,
+26.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+26.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+27.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+27.0,WB1,GEO_1_1,35.859781683097026,34.194612451212095,,,,eb_n0_below_demodulation_threshold,46.21643763232572,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451212095,256.0,4FSK,1/4 LDPC,,68.71643763232572,2000.0,QPSK,1/2 LDPC,
+27.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+27.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+28.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+28.0,WB1,GEO_1_1,35.85978168357992,34.19461245122119,,,,eb_n0_below_demodulation_threshold,46.21643763233479,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245122119,256.0,4FSK,1/4 LDPC,,68.71643763233482,2000.0,QPSK,1/2 LDPC,
+28.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+28.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+29.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+29.0,WB1,GEO_1_1,35.85978168406277,34.19461245123023,,,,eb_n0_below_demodulation_threshold,46.216437632343855,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245123023,256.0,4FSK,1/4 LDPC,,68.71643763234385,2000.0,QPSK,1/2 LDPC,
+29.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+29.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+30.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+30.0,WB1,GEO_1_1,35.859781684545645,34.194612451239266,,,,eb_n0_below_demodulation_threshold,46.21643763235289,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451239266,256.0,4FSK,1/4 LDPC,,68.71643763235289,2000.0,QPSK,1/2 LDPC,
+30.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+30.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+31.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+31.0,WB1,GEO_1_1,35.85978168502856,34.194612451248304,,,,eb_n0_below_demodulation_threshold,46.21643763236193,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451248304,256.0,4FSK,1/4 LDPC,,68.71643763236193,2000.0,QPSK,1/2 LDPC,
+31.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+31.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+32.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+32.0,WB1,GEO_1_1,35.859781685511436,34.19461245125734,,,,eb_n0_below_demodulation_threshold,46.21643763237097,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245125734,256.0,4FSK,1/4 LDPC,,68.71643763237097,2000.0,QPSK,1/2 LDPC,
+32.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+32.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+33.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+33.0,WB1,GEO_1_1,35.859781685994356,34.19461245126644,,,,eb_n0_below_demodulation_threshold,46.216437632380035,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245126644,256.0,4FSK,1/4 LDPC,,68.71643763238006,2000.0,QPSK,1/2 LDPC,
+33.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+33.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+34.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+34.0,WB1,GEO_1_1,35.85978168647725,34.194612451275475,,,,eb_n0_below_demodulation_threshold,46.2164376323891,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451275475,256.0,4FSK,1/4 LDPC,,68.7164376323891,2000.0,QPSK,1/2 LDPC,
+34.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+34.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+35.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+35.0,WB1,GEO_1_1,35.85978168696013,34.19461245128451,,,,eb_n0_below_demodulation_threshold,46.21643763239814,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245128451,256.0,4FSK,1/4 LDPC,,68.71643763239814,2000.0,QPSK,1/2 LDPC,
+35.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+35.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+36.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+36.0,WB1,GEO_1_1,35.85978168744301,34.19461245129355,,,,eb_n0_below_demodulation_threshold,46.21643763240718,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245129355,256.0,4FSK,1/4 LDPC,,68.71643763240718,2000.0,QPSK,1/2 LDPC,
+36.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+36.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+37.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+37.0,WB1,GEO_1_1,35.85978168792592,34.194612451302646,,,,eb_n0_below_demodulation_threshold,46.216437632416245,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451302646,256.0,4FSK,1/4 LDPC,,68.71643763241627,2000.0,QPSK,1/2 LDPC,
+37.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+37.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+38.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+38.0,WB1,GEO_1_1,35.859781688408816,34.194612451311684,,,,eb_n0_below_demodulation_threshold,46.216437632425254,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451311684,256.0,4FSK,1/4 LDPC,,68.71643763242525,2000.0,QPSK,1/2 LDPC,
+38.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+38.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+39.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+39.0,WB1,GEO_1_1,35.85978168889168,34.19461245132072,,,,eb_n0_below_demodulation_threshold,46.21643763243432,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245132072,256.0,4FSK,1/4 LDPC,,68.71643763243435,2000.0,QPSK,1/2 LDPC,
+39.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+39.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+40.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+40.0,WB1,GEO_1_1,35.85978168937464,34.19461245132976,,,,eb_n0_below_demodulation_threshold,46.21643763244339,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245132976,256.0,4FSK,1/4 LDPC,,68.71643763244339,2000.0,QPSK,1/2 LDPC,
+40.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+40.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+41.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+41.0,WB1,GEO_1_1,35.85978168985753,34.194612451338855,,,,eb_n0_below_demodulation_threshold,46.216437632452454,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451338855,256.0,4FSK,1/4 LDPC,,68.71643763245248,2000.0,QPSK,1/2 LDPC,
+41.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+41.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+42.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+42.0,WB1,GEO_1_1,35.85978169034043,34.19461245134789,,,,eb_n0_below_demodulation_threshold,46.216437632461464,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245134789,256.0,4FSK,1/4 LDPC,,68.71643763246146,2000.0,QPSK,1/2 LDPC,
+42.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+42.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+43.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+43.0,WB1,GEO_1_1,35.859781690823326,34.19461245135693,,,,eb_n0_below_demodulation_threshold,46.21643763247053,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245135693,256.0,4FSK,1/4 LDPC,,68.71643763247056,2000.0,QPSK,1/2 LDPC,
+43.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+43.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+44.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+44.0,WB1,GEO_1_1,35.85978169130624,34.19461245136597,,,,eb_n0_below_demodulation_threshold,46.2164376324796,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245136597,256.0,4FSK,1/4 LDPC,,68.7164376324796,2000.0,QPSK,1/2 LDPC,
+44.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+44.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+45.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+45.0,WB1,GEO_1_1,35.85978169178914,34.19461245137501,,,,eb_n0_below_demodulation_threshold,46.216437632488635,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245137501,256.0,4FSK,1/4 LDPC,,68.71643763248863,2000.0,QPSK,1/2 LDPC,
+45.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+45.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+46.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+46.0,WB1,GEO_1_1,35.85978169227206,34.1946124513841,,,,eb_n0_below_demodulation_threshold,46.21643763249767,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124513841,256.0,4FSK,1/4 LDPC,,68.71643763249767,2000.0,QPSK,1/2 LDPC,
+46.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+46.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+47.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+47.0,WB1,GEO_1_1,35.85978169275497,34.19461245139314,,,,eb_n0_below_demodulation_threshold,46.21643763250674,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245139314,256.0,4FSK,1/4 LDPC,,68.71643763250677,2000.0,QPSK,1/2 LDPC,
+47.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+47.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+48.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+48.0,WB1,GEO_1_1,35.85978169323789,34.19461245140218,,,,eb_n0_below_demodulation_threshold,46.216437632515806,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245140218,256.0,4FSK,1/4 LDPC,,68.7164376325158,2000.0,QPSK,1/2 LDPC,
+48.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+48.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+49.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+49.0,WB1,GEO_1_1,35.859781693720805,34.19461245141122,,,,eb_n0_below_demodulation_threshold,46.216437632524844,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245141122,256.0,4FSK,1/4 LDPC,,68.71643763252484,2000.0,QPSK,1/2 LDPC,
+49.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+49.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+50.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+50.0,WB1,GEO_1_1,35.859781694203726,34.19461245142031,,,,eb_n0_below_demodulation_threshold,46.21643763253388,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245142031,256.0,4FSK,1/4 LDPC,,68.71643763253388,2000.0,QPSK,1/2 LDPC,
+50.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+50.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+51.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+51.0,WB1,GEO_1_1,35.859781694686646,34.19461245142929,,,,eb_n0_below_demodulation_threshold,46.21643763254292,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245142929,256.0,4FSK,1/4 LDPC,,68.71643763254292,2000.0,QPSK,1/2 LDPC,
+51.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+51.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+52.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+52.0,WB1,GEO_1_1,35.85978169516955,34.19461245143839,,,,eb_n0_below_demodulation_threshold,46.21643763255199,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245143839,256.0,4FSK,1/4 LDPC,,68.71643763255202,2000.0,QPSK,1/2 LDPC,
+52.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+52.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+53.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+53.0,WB1,GEO_1_1,35.85978169565245,34.194612451447426,,,,eb_n0_below_demodulation_threshold,46.21643763256105,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451447426,256.0,4FSK,1/4 LDPC,,68.71643763256105,2000.0,QPSK,1/2 LDPC,
+53.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+53.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+54.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+54.0,WB1,GEO_1_1,35.859781696135414,34.19461245145652,,,,eb_n0_below_demodulation_threshold,46.21643763257012,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245145652,256.0,4FSK,1/4 LDPC,,68.71643763257015,2000.0,QPSK,1/2 LDPC,
+54.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+54.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+55.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+55.0,WB1,GEO_1_1,35.85978169661832,34.1946124514655,,,,eb_n0_below_demodulation_threshold,46.21643763257913,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124514655,256.0,4FSK,1/4 LDPC,,68.71643763257913,2000.0,QPSK,1/2 LDPC,
+55.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+55.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+56.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+56.0,WB1,GEO_1_1,35.85978169710125,34.1946124514746,,,,eb_n0_below_demodulation_threshold,46.216437632588196,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124514746,256.0,4FSK,1/4 LDPC,,68.71643763258822,2000.0,QPSK,1/2 LDPC,
+56.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+56.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+57.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+57.0,WB1,GEO_1_1,35.85978169758419,34.194612451483636,,,,eb_n0_below_demodulation_threshold,46.21643763259726,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451483636,256.0,4FSK,1/4 LDPC,,68.71643763259726,2000.0,QPSK,1/2 LDPC,
+57.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+57.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+58.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+58.0,WB1,GEO_1_1,35.85978169806711,34.194612451492674,,,,eb_n0_below_demodulation_threshold,46.2164376326063,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451492674,256.0,4FSK,1/4 LDPC,,68.7164376326063,2000.0,QPSK,1/2 LDPC,
+58.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+58.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+59.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+59.0,WB1,GEO_1_1,35.859781698550044,34.19461245150171,,,,eb_n0_below_demodulation_threshold,46.21643763261534,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245150171,256.0,4FSK,1/4 LDPC,,68.71643763261534,2000.0,QPSK,1/2 LDPC,
+59.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+59.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+60.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+60.0,WB1,GEO_1_1,35.859781699032986,34.19461245151081,,,,eb_n0_below_demodulation_threshold,46.216437632624405,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245151081,256.0,4FSK,1/4 LDPC,,68.71643763262443,2000.0,QPSK,1/2 LDPC,
+60.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+60.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+61.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+61.0,WB1,GEO_1_1,35.859781699515935,34.194612451519845,,,,eb_n0_below_demodulation_threshold,46.21643763263347,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451519845,256.0,4FSK,1/4 LDPC,,68.71643763263347,2000.0,QPSK,1/2 LDPC,
+61.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+61.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+62.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+62.0,WB1,GEO_1_1,35.85978169999886,34.19461245152888,,,,eb_n0_below_demodulation_threshold,46.21643763264251,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245152888,256.0,4FSK,1/4 LDPC,,68.71643763264251,2000.0,QPSK,1/2 LDPC,
+62.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+62.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+63.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+63.0,WB1,GEO_1_1,35.85978170048176,34.19461245153792,,,,eb_n0_below_demodulation_threshold,46.21643763265155,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245153792,256.0,4FSK,1/4 LDPC,,68.71643763265155,2000.0,QPSK,1/2 LDPC,
+63.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+63.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+64.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+64.0,WB1,GEO_1_1,35.8597817009647,34.19461245154696,,,,eb_n0_below_demodulation_threshold,46.216437632660586,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245154696,256.0,4FSK,1/4 LDPC,,68.71643763266059,2000.0,QPSK,1/2 LDPC,
+64.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+64.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+65.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+65.0,WB1,GEO_1_1,35.85978170144765,34.194612451556054,,,,eb_n0_below_demodulation_threshold,46.21643763266965,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451556054,256.0,4FSK,1/4 LDPC,,68.71643763266968,2000.0,QPSK,1/2 LDPC,
+65.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+65.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+66.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+66.0,WB1,GEO_1_1,35.859781701930594,34.19461245156509,,,,eb_n0_below_demodulation_threshold,46.21643763267872,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245156509,256.0,4FSK,1/4 LDPC,,68.71643763267872,2000.0,QPSK,1/2 LDPC,
+66.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+66.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+67.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+67.0,WB1,GEO_1_1,35.85978170241354,34.19461245157419,,,,eb_n0_below_demodulation_threshold,46.216437632687786,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245157419,256.0,4FSK,1/4 LDPC,,68.71643763268781,2000.0,QPSK,1/2 LDPC,
+67.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+67.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+68.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+68.0,WB1,GEO_1_1,35.859781702896484,34.19461245158317,,,,eb_n0_below_demodulation_threshold,46.216437632696795,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245158317,256.0,4FSK,1/4 LDPC,,68.7164376326968,2000.0,QPSK,1/2 LDPC,
+68.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+68.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+69.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+69.0,WB1,GEO_1_1,35.85978170337948,34.19461245159226,,,,eb_n0_below_demodulation_threshold,46.21643763270586,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245159226,256.0,4FSK,1/4 LDPC,,68.71643763270589,2000.0,QPSK,1/2 LDPC,
+69.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+69.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+70.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+70.0,WB1,GEO_1_1,35.8597817038624,34.1946124516013,,,,eb_n0_below_demodulation_threshold,46.21643763271493,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124516013,256.0,4FSK,1/4 LDPC,,68.71643763271493,2000.0,QPSK,1/2 LDPC,
+70.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+70.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+71.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+71.0,WB1,GEO_1_1,35.85978170434534,34.19461245161034,,,,eb_n0_below_demodulation_threshold,46.21643763272397,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245161034,256.0,4FSK,1/4 LDPC,,68.71643763272397,2000.0,QPSK,1/2 LDPC,
+71.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+71.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+72.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+72.0,WB1,GEO_1_1,35.8597817048283,34.19461245161938,,,,eb_n0_below_demodulation_threshold,46.216437632733005,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245161938,256.0,4FSK,1/4 LDPC,,68.716437632733,2000.0,QPSK,1/2 LDPC,
+72.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+72.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+73.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+73.0,WB1,GEO_1_1,35.859781705311235,34.19461245162847,,,,eb_n0_below_demodulation_threshold,46.21643763274207,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245162847,256.0,4FSK,1/4 LDPC,,68.7164376327421,2000.0,QPSK,1/2 LDPC,
+73.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+73.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+74.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+74.0,WB1,GEO_1_1,35.859781705794184,34.19461245163751,,,,eb_n0_below_demodulation_threshold,46.21643763275114,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245163751,256.0,4FSK,1/4 LDPC,,68.71643763275114,2000.0,QPSK,1/2 LDPC,
+74.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+74.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+75.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+75.0,WB1,GEO_1_1,35.85978170627714,34.19461245164655,,,,eb_n0_below_demodulation_threshold,46.216437632760176,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245164655,256.0,4FSK,1/4 LDPC,,68.71643763276018,2000.0,QPSK,1/2 LDPC,
+75.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+75.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+76.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+76.0,WB1,GEO_1_1,35.85978170676011,34.194612451655644,,,,eb_n0_below_demodulation_threshold,46.216437632769214,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451655644,256.0,4FSK,1/4 LDPC,,68.71643763276921,2000.0,QPSK,1/2 LDPC,
+76.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+76.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+77.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+77.0,WB1,GEO_1_1,35.85978170724307,34.194612451664625,,,,eb_n0_below_demodulation_threshold,46.21643763277825,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451664625,256.0,4FSK,1/4 LDPC,,68.71643763277825,2000.0,QPSK,1/2 LDPC,
+77.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+77.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+78.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+78.0,WB1,GEO_1_1,35.85978170772602,34.19461245167372,,,,eb_n0_below_demodulation_threshold,46.21643763278732,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245167372,256.0,4FSK,1/4 LDPC,,68.71643763278735,2000.0,QPSK,1/2 LDPC,
+78.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+78.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+79.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+79.0,WB1,GEO_1_1,35.85978170820899,34.19461245168276,,,,eb_n0_below_demodulation_threshold,46.216437632796385,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245168276,256.0,4FSK,1/4 LDPC,,68.71643763279639,2000.0,QPSK,1/2 LDPC,
+79.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+79.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+80.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+80.0,WB1,GEO_1_1,35.85978170869193,34.19461245169185,,,,eb_n0_below_demodulation_threshold,46.21643763280545,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245169185,256.0,4FSK,1/4 LDPC,,68.71643763280548,2000.0,QPSK,1/2 LDPC,
+80.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+80.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+81.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+81.0,WB1,GEO_1_1,35.859781709174925,34.194612451700834,,,,eb_n0_below_demodulation_threshold,46.21643763281446,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451700834,256.0,4FSK,1/4 LDPC,,68.71643763281446,2000.0,QPSK,1/2 LDPC,
+81.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+81.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+82.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+82.0,WB1,GEO_1_1,35.859781709657895,34.19461245170993,,,,eb_n0_below_demodulation_threshold,46.21643763282353,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245170993,256.0,4FSK,1/4 LDPC,,68.71643763282356,2000.0,QPSK,1/2 LDPC,
+82.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+82.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+83.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+83.0,WB1,GEO_1_1,35.85978171014088,34.19461245171897,,,,eb_n0_below_demodulation_threshold,46.216437632832594,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245171897,256.0,4FSK,1/4 LDPC,,68.7164376328326,2000.0,QPSK,1/2 LDPC,
+83.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+83.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+84.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+84.0,WB1,GEO_1_1,35.859781710623814,34.194612451728005,,,,eb_n0_below_demodulation_threshold,46.21643763284163,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451728005,256.0,4FSK,1/4 LDPC,,68.71643763284163,2000.0,QPSK,1/2 LDPC,
+84.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+84.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+85.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+85.0,WB1,GEO_1_1,35.859781711106805,34.1946124517371,,,,eb_n0_below_demodulation_threshold,46.2164376328507,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124517371,256.0,4FSK,1/4 LDPC,,68.71643763285073,2000.0,QPSK,1/2 LDPC,
+85.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+85.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+86.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+86.0,WB1,GEO_1_1,35.859781711589775,34.19461245174614,,,,eb_n0_below_demodulation_threshold,46.21643763285974,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245174614,256.0,4FSK,1/4 LDPC,,68.71643763285977,2000.0,QPSK,1/2 LDPC,
+86.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+86.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+87.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+87.0,WB1,GEO_1_1,35.859781712072746,34.19461245175518,,,,eb_n0_below_demodulation_threshold,46.216437632868804,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245175518,256.0,4FSK,1/4 LDPC,,68.7164376328688,2000.0,QPSK,1/2 LDPC,
+87.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+87.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+88.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+88.0,WB1,GEO_1_1,35.85978171255573,34.194612451764215,,,,eb_n0_below_demodulation_threshold,46.21643763287784,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451764215,256.0,4FSK,1/4 LDPC,,68.71643763287784,2000.0,QPSK,1/2 LDPC,
+88.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+88.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+89.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+89.0,WB1,GEO_1_1,35.85978171303872,34.19461245177331,,,,eb_n0_below_demodulation_threshold,46.21643763288691,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245177331,256.0,4FSK,1/4 LDPC,,68.71643763288694,2000.0,QPSK,1/2 LDPC,
+89.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+89.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+90.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+90.0,WB1,GEO_1_1,35.8597817135217,34.19461245178235,,,,eb_n0_below_demodulation_threshold,46.21643763289592,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245178235,256.0,4FSK,1/4 LDPC,,68.71643763289592,2000.0,QPSK,1/2 LDPC,
+90.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+90.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+91.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+91.0,WB1,GEO_1_1,35.859781714004676,34.194612451791386,,,,eb_n0_below_demodulation_threshold,46.216437632904984,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451791386,256.0,4FSK,1/4 LDPC,,68.71643763290501,2000.0,QPSK,1/2 LDPC,
+91.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+91.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+92.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+92.0,WB1,GEO_1_1,35.85978171448765,34.194612451800424,,,,eb_n0_below_demodulation_threshold,46.21643763291405,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451800424,256.0,4FSK,1/4 LDPC,,68.71643763291405,2000.0,QPSK,1/2 LDPC,
+92.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+92.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+93.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+93.0,WB1,GEO_1_1,35.859781714970644,34.19461245180952,,,,eb_n0_below_demodulation_threshold,46.21643763292312,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245180952,256.0,4FSK,1/4 LDPC,,68.71643763292315,2000.0,QPSK,1/2 LDPC,
+93.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+93.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+94.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+94.0,WB1,GEO_1_1,35.859781715453614,34.19461245181856,,,,eb_n0_below_demodulation_threshold,46.216437632932184,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245181856,256.0,4FSK,1/4 LDPC,,68.71643763293218,2000.0,QPSK,1/2 LDPC,
+94.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+94.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+95.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+95.0,WB1,GEO_1_1,35.8597817159366,34.194612451827595,,,,eb_n0_below_demodulation_threshold,46.216437632941194,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451827595,256.0,4FSK,1/4 LDPC,,68.71643763294122,2000.0,QPSK,1/2 LDPC,
+95.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+95.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+96.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+96.0,WB1,GEO_1_1,35.85978171641959,34.19461245183663,,,,eb_n0_below_demodulation_threshold,46.21643763295026,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245183663,256.0,4FSK,1/4 LDPC,,68.71643763295026,2000.0,QPSK,1/2 LDPC,
+96.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+96.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+97.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+97.0,WB1,GEO_1_1,35.859781716902596,34.19461245184567,,,,eb_n0_below_demodulation_threshold,46.2164376329593,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245184567,256.0,4FSK,1/4 LDPC,,68.7164376329593,2000.0,QPSK,1/2 LDPC,
+97.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+97.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+98.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+98.0,WB1,GEO_1_1,35.85978171738558,34.194612451854766,,,,eb_n0_below_demodulation_threshold,46.216437632968365,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451854766,256.0,4FSK,1/4 LDPC,,68.7164376329684,2000.0,QPSK,1/2 LDPC,
+98.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+98.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+99.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+99.0,WB1,GEO_1_1,35.85978171786857,34.194612451863804,,,,eb_n0_below_demodulation_threshold,46.21643763297743,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451863804,256.0,4FSK,1/4 LDPC,,68.71643763297743,2000.0,QPSK,1/2 LDPC,
+99.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+99.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+100.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+100.0,WB1,GEO_1_1,35.859781718351556,34.19461245187284,,,,eb_n0_below_demodulation_threshold,46.21643763298647,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245187284,256.0,4FSK,1/4 LDPC,,68.71643763298647,2000.0,QPSK,1/2 LDPC,
+100.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+100.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+101.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+101.0,WB1,GEO_1_1,35.85978171883457,34.19461245188188,,,,eb_n0_below_demodulation_threshold,46.21643763299551,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245188188,256.0,4FSK,1/4 LDPC,,68.71643763299551,2000.0,QPSK,1/2 LDPC,
+101.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+101.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+102.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+102.0,WB1,GEO_1_1,35.85978171931755,34.194612451890976,,,,eb_n0_below_demodulation_threshold,46.216437633004574,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451890976,256.0,4FSK,1/4 LDPC,,68.7164376330046,2000.0,QPSK,1/2 LDPC,
+102.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+102.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+103.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+103.0,WB1,GEO_1_1,35.859781719800566,34.194612451900014,,,,eb_n0_below_demodulation_threshold,46.21643763301364,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451900014,256.0,4FSK,1/4 LDPC,,68.71643763301364,2000.0,QPSK,1/2 LDPC,
+103.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+103.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+104.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+104.0,WB1,GEO_1_1,35.859781720283564,34.19461245190905,,,,eb_n0_below_demodulation_threshold,46.21643763302268,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245190905,256.0,4FSK,1/4 LDPC,,68.71643763302268,2000.0,QPSK,1/2 LDPC,
+104.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+104.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+105.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+105.0,WB1,GEO_1_1,35.85978172076656,34.19461245191815,,,,eb_n0_below_demodulation_threshold,46.216437633031745,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245191815,256.0,4FSK,1/4 LDPC,,68.71643763303177,2000.0,QPSK,1/2 LDPC,
+105.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+105.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+106.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+106.0,WB1,GEO_1_1,35.85978172124957,34.194612451927185,,,,eb_n0_below_demodulation_threshold,46.21643763304078,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451927185,256.0,4FSK,1/4 LDPC,,68.71643763304081,2000.0,QPSK,1/2 LDPC,
+106.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+106.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+107.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+107.0,WB1,GEO_1_1,35.85978172173258,34.19461245193622,,,,eb_n0_below_demodulation_threshold,46.21643763304985,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245193622,256.0,4FSK,1/4 LDPC,,68.71643763304985,2000.0,QPSK,1/2 LDPC,
+107.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+107.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+108.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+108.0,WB1,GEO_1_1,35.85978172221558,34.19461245194526,,,,eb_n0_below_demodulation_threshold,46.21643763305889,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245194526,256.0,4FSK,1/4 LDPC,,68.71643763305889,2000.0,QPSK,1/2 LDPC,
+108.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+108.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+109.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+109.0,WB1,GEO_1_1,35.85978172269862,34.194612451954356,,,,eb_n0_below_demodulation_threshold,46.216437633067954,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451954356,256.0,4FSK,1/4 LDPC,,68.71643763306798,2000.0,QPSK,1/2 LDPC,
+109.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+109.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+110.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+110.0,WB1,GEO_1_1,35.85978172318162,34.19461245196334,,,,eb_n0_below_demodulation_threshold,46.216437633076964,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245196334,256.0,4FSK,1/4 LDPC,,68.71643763307696,2000.0,QPSK,1/2 LDPC,
+110.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+110.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+111.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+111.0,WB1,GEO_1_1,35.859781723664625,34.19461245197243,,,,eb_n0_below_demodulation_threshold,46.21643763308603,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245197243,256.0,4FSK,1/4 LDPC,,68.71643763308606,2000.0,QPSK,1/2 LDPC,
+111.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+111.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+112.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+112.0,WB1,GEO_1_1,35.85978172414766,34.19461245198147,,,,eb_n0_below_demodulation_threshold,46.2164376330951,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245198147,256.0,4FSK,1/4 LDPC,,68.7164376330951,2000.0,QPSK,1/2 LDPC,
+112.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+112.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+113.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+113.0,WB1,GEO_1_1,35.85978172463065,34.194612451990565,,,,eb_n0_below_demodulation_threshold,46.216437633104164,9.6,π/4-DBPSK,1/4 LDPC,,58.194612451990565,256.0,4FSK,1/4 LDPC,,68.71643763310419,2000.0,QPSK,1/2 LDPC,
+113.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+113.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+114.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+114.0,WB1,GEO_1_1,35.85978172511367,34.1946124519996,,,,eb_n0_below_demodulation_threshold,46.21643763311323,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124519996,256.0,4FSK,1/4 LDPC,,68.71643763311323,2000.0,QPSK,1/2 LDPC,
+114.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+114.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+115.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+115.0,WB1,GEO_1_1,35.859781725596676,34.19461245200864,,,,eb_n0_below_demodulation_threshold,46.21643763312227,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245200864,256.0,4FSK,1/4 LDPC,,68.71643763312227,2000.0,QPSK,1/2 LDPC,
+115.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+115.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+116.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+116.0,WB1,GEO_1_1,35.85978172607972,34.19461245201768,,,,eb_n0_below_demodulation_threshold,46.21643763313131,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245201768,256.0,4FSK,1/4 LDPC,,68.7164376331313,2000.0,QPSK,1/2 LDPC,
+116.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+116.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+117.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+117.0,WB1,GEO_1_1,35.85978172656273,34.19461245202672,,,,eb_n0_below_demodulation_threshold,46.216437633140345,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245202672,256.0,4FSK,1/4 LDPC,,68.71643763314034,2000.0,QPSK,1/2 LDPC,
+117.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+117.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+118.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+118.0,WB1,GEO_1_1,35.85978172704577,34.19461245203581,,,,eb_n0_below_demodulation_threshold,46.21643763314941,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245203581,256.0,4FSK,1/4 LDPC,,68.71643763314944,2000.0,QPSK,1/2 LDPC,
+118.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+118.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+119.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+119.0,WB1,GEO_1_1,35.85978172752878,34.19461245204485,,,,eb_n0_below_demodulation_threshold,46.21643763315848,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245204485,256.0,4FSK,1/4 LDPC,,68.71643763315848,2000.0,QPSK,1/2 LDPC,
+119.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+119.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+120.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+120.0,WB1,GEO_1_1,35.859781728011825,34.194612452053946,,,,eb_n0_below_demodulation_threshold,46.216437633167544,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452053946,256.0,4FSK,1/4 LDPC,,68.71643763316757,2000.0,QPSK,1/2 LDPC,
+120.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+120.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+121.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+121.0,WB1,GEO_1_1,35.85978172849486,34.19461245206293,,,,eb_n0_below_demodulation_threshold,46.216437633176554,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245206293,256.0,4FSK,1/4 LDPC,,68.71643763317655,2000.0,QPSK,1/2 LDPC,
+121.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+121.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+122.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+122.0,WB1,GEO_1_1,35.859781728977886,34.19461245207202,,,,eb_n0_below_demodulation_threshold,46.21643763318562,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245207202,256.0,4FSK,1/4 LDPC,,68.71643763318565,2000.0,QPSK,1/2 LDPC,
+122.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+122.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+123.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+123.0,WB1,GEO_1_1,35.85978172946089,34.19461245208106,,,,eb_n0_below_demodulation_threshold,46.21643763319469,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245208106,256.0,4FSK,1/4 LDPC,,68.71643763319469,2000.0,QPSK,1/2 LDPC,
+123.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+123.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+124.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+124.0,WB1,GEO_1_1,35.85978172994394,34.1946124520901,,,,eb_n0_below_demodulation_threshold,46.216437633203725,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124520901,256.0,4FSK,1/4 LDPC,,68.71643763320372,2000.0,QPSK,1/2 LDPC,
+124.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+124.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+125.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+125.0,WB1,GEO_1_1,35.859781730426995,34.19461245209919,,,,eb_n0_below_demodulation_threshold,46.21643763321279,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245209919,256.0,4FSK,1/4 LDPC,,68.71643763321282,2000.0,QPSK,1/2 LDPC,
+125.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+125.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+126.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+126.0,WB1,GEO_1_1,35.85978173091002,34.19461245210823,,,,eb_n0_below_demodulation_threshold,46.21643763322183,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245210823,256.0,4FSK,1/4 LDPC,,68.71643763322186,2000.0,QPSK,1/2 LDPC,
+126.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+126.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+127.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+127.0,WB1,GEO_1_1,35.859781731393056,34.19461245211727,,,,eb_n0_below_demodulation_threshold,46.216437633230896,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245211727,256.0,4FSK,1/4 LDPC,,68.7164376332309,2000.0,QPSK,1/2 LDPC,
+127.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+127.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+128.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+128.0,WB1,GEO_1_1,35.859781731876105,34.19461245212631,,,,eb_n0_below_demodulation_threshold,46.216437633239934,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245212631,256.0,4FSK,1/4 LDPC,,68.71643763323993,2000.0,QPSK,1/2 LDPC,
+128.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+128.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+129.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+129.0,WB1,GEO_1_1,35.859781732359124,34.1946124521354,,,,eb_n0_below_demodulation_threshold,46.216437633249,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124521354,256.0,4FSK,1/4 LDPC,,68.71643763324903,2000.0,QPSK,1/2 LDPC,
+129.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+129.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+130.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+130.0,WB1,GEO_1_1,35.85978173284216,34.19461245214444,,,,eb_n0_below_demodulation_threshold,46.21643763325807,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245214444,256.0,4FSK,1/4 LDPC,,68.71643763325807,2000.0,QPSK,1/2 LDPC,
+130.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+130.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+131.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+131.0,WB1,GEO_1_1,35.85978173332521,34.19461245215348,,,,eb_n0_below_demodulation_threshold,46.216437633267105,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245215348,256.0,4FSK,1/4 LDPC,,68.7164376332671,2000.0,QPSK,1/2 LDPC,
+131.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+131.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+132.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+132.0,WB1,GEO_1_1,35.85978173380826,34.19461245216252,,,,eb_n0_below_demodulation_threshold,46.21643763327614,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245216252,256.0,4FSK,1/4 LDPC,,68.71643763327614,2000.0,QPSK,1/2 LDPC,
+132.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+132.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+133.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+133.0,WB1,GEO_1_1,35.85978173429131,34.19461245217161,,,,eb_n0_below_demodulation_threshold,46.21643763328521,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245217161,256.0,4FSK,1/4 LDPC,,68.71643763328524,2000.0,QPSK,1/2 LDPC,
+133.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+133.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+134.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+134.0,WB1,GEO_1_1,35.85978173477439,34.19461245218065,,,,eb_n0_below_demodulation_threshold,46.21643763329428,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245218065,256.0,4FSK,1/4 LDPC,,68.71643763329428,2000.0,QPSK,1/2 LDPC,
+134.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+134.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+135.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+135.0,WB1,GEO_1_1,35.859781735257414,34.19461245218969,,,,eb_n0_below_demodulation_threshold,46.216437633303315,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245218969,256.0,4FSK,1/4 LDPC,,68.71643763330331,2000.0,QPSK,1/2 LDPC,
+135.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+135.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+136.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+136.0,WB1,GEO_1_1,35.859781735740484,34.19461245219878,,,,eb_n0_below_demodulation_threshold,46.21643763331238,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245219878,256.0,4FSK,1/4 LDPC,,68.71643763331241,2000.0,QPSK,1/2 LDPC,
+136.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+136.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+137.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+137.0,WB1,GEO_1_1,35.8597817362235,34.19461245220782,,,,eb_n0_below_demodulation_threshold,46.21643763332145,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245220782,256.0,4FSK,1/4 LDPC,,68.71643763332145,2000.0,QPSK,1/2 LDPC,
+137.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+137.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+138.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+138.0,WB1,GEO_1_1,35.85978173670658,34.19461245221686,,,,eb_n0_below_demodulation_threshold,46.21643763333046,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245221686,256.0,4FSK,1/4 LDPC,,68.71643763333049,2000.0,QPSK,1/2 LDPC,
+138.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+138.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+139.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+139.0,WB1,GEO_1_1,35.85978173718962,34.1946124522259,,,,eb_n0_below_demodulation_threshold,46.216437633339524,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124522259,256.0,4FSK,1/4 LDPC,,68.71643763333952,2000.0,QPSK,1/2 LDPC,
+139.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+139.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+140.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+140.0,WB1,GEO_1_1,35.859781737672705,34.19461245223499,,,,eb_n0_below_demodulation_threshold,46.21643763334859,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245223499,256.0,4FSK,1/4 LDPC,,68.71643763334862,2000.0,QPSK,1/2 LDPC,
+140.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+140.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+141.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+141.0,WB1,GEO_1_1,35.859781738155775,34.19461245224403,,,,eb_n0_below_demodulation_threshold,46.21643763335766,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245224403,256.0,4FSK,1/4 LDPC,,68.71643763335766,2000.0,QPSK,1/2 LDPC,
+141.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+141.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+142.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+142.0,WB1,GEO_1_1,35.85978173863883,34.19461245225307,,,,eb_n0_below_demodulation_threshold,46.216437633366695,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245225307,256.0,4FSK,1/4 LDPC,,68.7164376333667,2000.0,QPSK,1/2 LDPC,
+142.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+142.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+143.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+143.0,WB1,GEO_1_1,35.85978173912189,34.19461245226216,,,,eb_n0_below_demodulation_threshold,46.21643763337576,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245226216,256.0,4FSK,1/4 LDPC,,68.71643763337579,2000.0,QPSK,1/2 LDPC,
+143.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+143.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+144.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+144.0,WB1,GEO_1_1,35.85978173960491,34.194612452271144,,,,eb_n0_below_demodulation_threshold,46.21643763338477,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452271144,256.0,4FSK,1/4 LDPC,,68.71643763338477,2000.0,QPSK,1/2 LDPC,
+144.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+144.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+145.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+145.0,WB1,GEO_1_1,35.859781740087996,34.19461245228024,,,,eb_n0_below_demodulation_threshold,46.21643763339384,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245228024,256.0,4FSK,1/4 LDPC,,68.71643763339387,2000.0,QPSK,1/2 LDPC,
+145.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+145.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+146.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+146.0,WB1,GEO_1_1,35.85978174057108,34.19461245228928,,,,eb_n0_below_demodulation_threshold,46.216437633402904,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245228928,256.0,4FSK,1/4 LDPC,,68.7164376334029,2000.0,QPSK,1/2 LDPC,
+146.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+146.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+147.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+147.0,WB1,GEO_1_1,35.85978174105414,34.19461245229837,,,,eb_n0_below_demodulation_threshold,46.21643763341197,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245229837,256.0,4FSK,1/4 LDPC,,68.716437633412,2000.0,QPSK,1/2 LDPC,
+147.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+147.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+148.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+148.0,WB1,GEO_1_1,35.85978174153722,34.19461245230741,,,,eb_n0_below_demodulation_threshold,46.21643763342104,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245230741,256.0,4FSK,1/4 LDPC,,68.71643763342104,2000.0,QPSK,1/2 LDPC,
+148.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+148.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+149.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+149.0,WB1,GEO_1_1,35.85978174202031,34.19461245231645,,,,eb_n0_below_demodulation_threshold,46.21643763343005,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245231645,256.0,4FSK,1/4 LDPC,,68.71643763343008,2000.0,QPSK,1/2 LDPC,
+149.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+149.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+150.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+150.0,WB1,GEO_1_1,35.85978174250338,34.19461245232549,,,,eb_n0_below_demodulation_threshold,46.216437633439114,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245232549,256.0,4FSK,1/4 LDPC,,68.71643763343911,2000.0,QPSK,1/2 LDPC,
+150.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+150.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+151.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+151.0,WB1,GEO_1_1,35.859781742986435,34.194612452334525,,,,eb_n0_below_demodulation_threshold,46.21643763344815,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452334525,256.0,4FSK,1/4 LDPC,,68.71643763344815,2000.0,QPSK,1/2 LDPC,
+151.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+151.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+152.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+152.0,WB1,GEO_1_1,35.85978174346949,34.19461245234362,,,,eb_n0_below_demodulation_threshold,46.21643763345722,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245234362,256.0,4FSK,1/4 LDPC,,68.71643763345725,2000.0,QPSK,1/2 LDPC,
+152.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+152.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+153.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+153.0,WB1,GEO_1_1,35.859781743952574,34.19461245235266,,,,eb_n0_below_demodulation_threshold,46.216437633466285,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245235266,256.0,4FSK,1/4 LDPC,,68.71643763346628,2000.0,QPSK,1/2 LDPC,
+153.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+153.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+154.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+154.0,WB1,GEO_1_1,35.85978174443567,34.19461245236175,,,,eb_n0_below_demodulation_threshold,46.21643763347535,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245236175,256.0,4FSK,1/4 LDPC,,68.71643763347538,2000.0,QPSK,1/2 LDPC,
+154.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+154.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+155.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+155.0,WB1,GEO_1_1,35.85978174491876,34.19461245237079,,,,eb_n0_below_demodulation_threshold,46.21643763348442,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245237079,256.0,4FSK,1/4 LDPC,,68.71643763348442,2000.0,QPSK,1/2 LDPC,
+155.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+155.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+156.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+156.0,WB1,GEO_1_1,35.859781745401826,34.19461245237983,,,,eb_n0_below_demodulation_threshold,46.21643763349343,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245237983,256.0,4FSK,1/4 LDPC,,68.71643763349346,2000.0,QPSK,1/2 LDPC,
+156.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+156.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+157.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+157.0,WB1,GEO_1_1,35.859781745884945,34.19461245238887,,,,eb_n0_below_demodulation_threshold,46.216437633502494,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245238887,256.0,4FSK,1/4 LDPC,,68.7164376335025,2000.0,QPSK,1/2 LDPC,
+157.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+157.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+158.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+158.0,WB1,GEO_1_1,35.85978174636803,34.194612452397905,,,,eb_n0_below_demodulation_threshold,46.21643763351153,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452397905,256.0,4FSK,1/4 LDPC,,68.71643763351153,2000.0,QPSK,1/2 LDPC,
+158.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+158.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+159.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+159.0,WB1,GEO_1_1,35.8597817468511,34.194612452407,,,,eb_n0_below_demodulation_threshold,46.2164376335206,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452407,256.0,4FSK,1/4 LDPC,,68.71643763352063,2000.0,QPSK,1/2 LDPC,
+159.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+159.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+160.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+160.0,WB1,GEO_1_1,35.859781747334196,34.19461245241604,,,,eb_n0_below_demodulation_threshold,46.216437633529665,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245241604,256.0,4FSK,1/4 LDPC,,68.71643763352967,2000.0,QPSK,1/2 LDPC,
+160.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+160.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+161.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+161.0,WB1,GEO_1_1,35.85978174781727,34.19461245242513,,,,eb_n0_below_demodulation_threshold,46.21643763353873,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245242513,256.0,4FSK,1/4 LDPC,,68.71643763353876,2000.0,QPSK,1/2 LDPC,
+161.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+161.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+162.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+162.0,WB1,GEO_1_1,35.85978174830039,34.19461245243417,,,,eb_n0_below_demodulation_threshold,46.21643763354774,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245243417,256.0,4FSK,1/4 LDPC,,68.71643763354774,2000.0,QPSK,1/2 LDPC,
+162.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+162.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+163.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+163.0,WB1,GEO_1_1,35.85978174878346,34.19461245244321,,,,eb_n0_below_demodulation_threshold,46.21643763355681,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245244321,256.0,4FSK,1/4 LDPC,,68.71643763355684,2000.0,QPSK,1/2 LDPC,
+163.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+163.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+164.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+164.0,WB1,GEO_1_1,35.85978174926657,34.19461245245225,,,,eb_n0_below_demodulation_threshold,46.216437633565874,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245245225,256.0,4FSK,1/4 LDPC,,68.71643763356587,2000.0,QPSK,1/2 LDPC,
+164.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+164.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+165.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+165.0,WB1,GEO_1_1,35.85978174974968,34.194612452461286,,,,eb_n0_below_demodulation_threshold,46.21643763357491,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452461286,256.0,4FSK,1/4 LDPC,,68.71643763357491,2000.0,QPSK,1/2 LDPC,
+165.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+165.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+166.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+166.0,WB1,GEO_1_1,35.859781750232756,34.19461245247038,,,,eb_n0_below_demodulation_threshold,46.21643763358398,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245247038,256.0,4FSK,1/4 LDPC,,68.71643763358401,2000.0,QPSK,1/2 LDPC,
+166.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+166.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+167.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+167.0,WB1,GEO_1_1,35.859781750715854,34.19461245247942,,,,eb_n0_below_demodulation_threshold,46.216437633593046,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245247942,256.0,4FSK,1/4 LDPC,,68.71643763359305,2000.0,QPSK,1/2 LDPC,
+167.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+167.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+168.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+168.0,WB1,GEO_1_1,35.85978175119896,34.194612452488514,,,,eb_n0_below_demodulation_threshold,46.21643763360211,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452488514,256.0,4FSK,1/4 LDPC,,68.71643763360214,2000.0,QPSK,1/2 LDPC,
+168.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+168.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+169.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+169.0,WB1,GEO_1_1,35.85978175168207,34.194612452497495,,,,eb_n0_below_demodulation_threshold,46.21643763361112,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452497495,256.0,4FSK,1/4 LDPC,,68.71643763361112,2000.0,QPSK,1/2 LDPC,
+169.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+169.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+170.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+170.0,WB1,GEO_1_1,35.859781752165205,34.19461245250659,,,,eb_n0_below_demodulation_threshold,46.21643763362019,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245250659,256.0,4FSK,1/4 LDPC,,68.71643763362022,2000.0,QPSK,1/2 LDPC,
+170.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+170.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+171.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+171.0,WB1,GEO_1_1,35.8597817526483,34.19461245251563,,,,eb_n0_below_demodulation_threshold,46.216437633629255,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245251563,256.0,4FSK,1/4 LDPC,,68.71643763362925,2000.0,QPSK,1/2 LDPC,
+171.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+171.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+172.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+172.0,WB1,GEO_1_1,35.859781753131415,34.194612452524666,,,,eb_n0_below_demodulation_threshold,46.21643763363829,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452524666,256.0,4FSK,1/4 LDPC,,68.7164376336383,2000.0,QPSK,1/2 LDPC,
+172.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+172.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+173.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+173.0,WB1,GEO_1_1,35.859781753614506,34.19461245253376,,,,eb_n0_below_demodulation_threshold,46.21643763364736,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245253376,256.0,4FSK,1/4 LDPC,,68.71643763364739,2000.0,QPSK,1/2 LDPC,
+173.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+173.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+174.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+174.0,WB1,GEO_1_1,35.85978175409762,34.1946124525428,,,,eb_n0_below_demodulation_threshold,46.216437633656426,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124525428,256.0,4FSK,1/4 LDPC,,68.71643763365643,2000.0,QPSK,1/2 LDPC,
+174.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+174.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+175.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+175.0,WB1,GEO_1_1,35.859781754580744,34.194612452551894,,,,eb_n0_below_demodulation_threshold,46.21643763366549,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452551894,256.0,4FSK,1/4 LDPC,,68.71643763366552,2000.0,QPSK,1/2 LDPC,
+175.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+175.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+176.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+176.0,WB1,GEO_1_1,35.859781755063835,34.19461245256093,,,,eb_n0_below_demodulation_threshold,46.21643763367456,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245256093,256.0,4FSK,1/4 LDPC,,68.71643763367456,2000.0,QPSK,1/2 LDPC,
+176.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+176.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+177.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+177.0,WB1,GEO_1_1,35.859781755546976,34.19461245256997,,,,eb_n0_below_demodulation_threshold,46.21643763368357,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245256997,256.0,4FSK,1/4 LDPC,,68.7164376336836,2000.0,QPSK,1/2 LDPC,
+177.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+177.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+178.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+178.0,WB1,GEO_1_1,35.859781756030095,34.19461245257901,,,,eb_n0_below_demodulation_threshold,46.216437633692635,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245257901,256.0,4FSK,1/4 LDPC,,68.71643763369264,2000.0,QPSK,1/2 LDPC,
+178.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+178.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+179.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+179.0,WB1,GEO_1_1,35.85978175651319,34.194612452588046,,,,eb_n0_below_demodulation_threshold,46.21643763370167,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452588046,256.0,4FSK,1/4 LDPC,,68.71643763370167,2000.0,QPSK,1/2 LDPC,
+179.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+179.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+180.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+180.0,WB1,GEO_1_1,35.85978175699631,34.19461245259714,,,,eb_n0_below_demodulation_threshold,46.21643763371074,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245259714,256.0,4FSK,1/4 LDPC,,68.71643763371077,2000.0,QPSK,1/2 LDPC,
+180.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+180.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+181.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+181.0,WB1,GEO_1_1,35.85978175747944,34.19461245260618,,,,eb_n0_below_demodulation_threshold,46.216437633719806,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245260618,256.0,4FSK,1/4 LDPC,,68.7164376337198,2000.0,QPSK,1/2 LDPC,
+181.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+181.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+182.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+182.0,WB1,GEO_1_1,35.85978175796258,34.194612452615274,,,,eb_n0_below_demodulation_threshold,46.21643763372887,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452615274,256.0,4FSK,1/4 LDPC,,68.7164376337289,2000.0,QPSK,1/2 LDPC,
+182.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+182.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+183.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+183.0,WB1,GEO_1_1,35.85978175844569,34.19461245262431,,,,eb_n0_below_demodulation_threshold,46.21643763373794,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245262431,256.0,4FSK,1/4 LDPC,,68.71643763373794,2000.0,QPSK,1/2 LDPC,
+183.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+183.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+184.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+184.0,WB1,GEO_1_1,35.859781758928854,34.19461245263335,,,,eb_n0_below_demodulation_threshold,46.21643763374695,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245263335,256.0,4FSK,1/4 LDPC,,68.71643763374698,2000.0,QPSK,1/2 LDPC,
+184.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+184.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+185.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+185.0,WB1,GEO_1_1,35.85978175941196,34.19461245264239,,,,eb_n0_below_demodulation_threshold,46.216437633756016,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245264239,256.0,4FSK,1/4 LDPC,,68.71643763375602,2000.0,QPSK,1/2 LDPC,
+185.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+185.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+186.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+186.0,WB1,GEO_1_1,35.8597817598951,34.19461245265143,,,,eb_n0_below_demodulation_threshold,46.216437633765054,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245265143,256.0,4FSK,1/4 LDPC,,68.71643763376505,2000.0,QPSK,1/2 LDPC,
+186.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+186.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+187.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+187.0,WB1,GEO_1_1,35.85978176037821,34.19461245266052,,,,eb_n0_below_demodulation_threshold,46.21643763377412,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245266052,256.0,4FSK,1/4 LDPC,,68.71643763377415,2000.0,QPSK,1/2 LDPC,
+187.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+187.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+188.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+188.0,WB1,GEO_1_1,35.859781760861345,34.19461245266956,,,,eb_n0_below_demodulation_threshold,46.21643763378319,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245266956,256.0,4FSK,1/4 LDPC,,68.71643763378319,2000.0,QPSK,1/2 LDPC,
+188.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+188.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+189.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+189.0,WB1,GEO_1_1,35.859781761344486,34.194612452678655,,,,eb_n0_below_demodulation_threshold,46.21643763379225,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452678655,256.0,4FSK,1/4 LDPC,,68.71643763379228,2000.0,QPSK,1/2 LDPC,
+189.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+189.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+190.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+190.0,WB1,GEO_1_1,35.859781761827655,34.19461245268769,,,,eb_n0_below_demodulation_threshold,46.21643763380132,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245268769,256.0,4FSK,1/4 LDPC,,68.71643763380132,2000.0,QPSK,1/2 LDPC,
+190.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+190.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+191.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+191.0,WB1,GEO_1_1,35.85978176231079,34.19461245269673,,,,eb_n0_below_demodulation_threshold,46.21643763381033,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245269673,256.0,4FSK,1/4 LDPC,,68.71643763381036,2000.0,QPSK,1/2 LDPC,
+191.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+191.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+192.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+192.0,WB1,GEO_1_1,35.859781762793894,34.19461245270577,,,,eb_n0_below_demodulation_threshold,46.216437633819396,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245270577,256.0,4FSK,1/4 LDPC,,68.7164376338194,2000.0,QPSK,1/2 LDPC,
+192.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+192.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+193.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+193.0,WB1,GEO_1_1,35.85978176327708,34.19461245271481,,,,eb_n0_below_demodulation_threshold,46.216437633828434,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245271481,256.0,4FSK,1/4 LDPC,,68.71643763382843,2000.0,QPSK,1/2 LDPC,
+193.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+193.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+194.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+194.0,WB1,GEO_1_1,35.85978176376021,34.1946124527239,,,,eb_n0_below_demodulation_threshold,46.2164376338375,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124527239,256.0,4FSK,1/4 LDPC,,68.71643763383753,2000.0,QPSK,1/2 LDPC,
+194.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+194.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+195.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+195.0,WB1,GEO_1_1,35.859781764243344,34.19461245273294,,,,eb_n0_below_demodulation_threshold,46.21643763384657,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245273294,256.0,4FSK,1/4 LDPC,,68.71643763384657,2000.0,QPSK,1/2 LDPC,
+195.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+195.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+196.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+196.0,WB1,GEO_1_1,35.85978176472649,34.194612452742035,,,,eb_n0_below_demodulation_threshold,46.216437633855634,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452742035,256.0,4FSK,1/4 LDPC,,68.71643763385566,2000.0,QPSK,1/2 LDPC,
+196.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+196.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+197.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+197.0,WB1,GEO_1_1,35.859781765209625,34.19461245275107,,,,eb_n0_below_demodulation_threshold,46.2164376338647,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245275107,256.0,4FSK,1/4 LDPC,,68.7164376338647,2000.0,QPSK,1/2 LDPC,
+197.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+197.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+198.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+198.0,WB1,GEO_1_1,35.85978176569278,34.19461245276011,,,,eb_n0_below_demodulation_threshold,46.21643763387374,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245276011,256.0,4FSK,1/4 LDPC,,68.71643763387374,2000.0,QPSK,1/2 LDPC,
+198.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+198.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+199.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+199.0,WB1,GEO_1_1,35.85978176617594,34.194612452769206,,,,eb_n0_below_demodulation_threshold,46.21643763388278,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452769206,256.0,4FSK,1/4 LDPC,,68.71643763388278,2000.0,QPSK,1/2 LDPC,
+199.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+199.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+200.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+200.0,WB1,GEO_1_1,35.85978176665909,34.194612452778244,,,,eb_n0_below_demodulation_threshold,46.21643763389187,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452778244,256.0,4FSK,1/4 LDPC,,68.71643763389187,2000.0,QPSK,1/2 LDPC,
+200.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+200.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+201.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+201.0,WB1,GEO_1_1,35.859781767142245,34.19461245278728,,,,eb_n0_below_demodulation_threshold,46.21643763390088,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245278728,256.0,4FSK,1/4 LDPC,,68.71643763390091,2000.0,QPSK,1/2 LDPC,
+201.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+201.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+202.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+202.0,WB1,GEO_1_1,35.85978176762541,34.19461245279632,,,,eb_n0_below_demodulation_threshold,46.21643763390995,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245279632,256.0,4FSK,1/4 LDPC,,68.71643763390995,2000.0,QPSK,1/2 LDPC,
+202.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+202.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+203.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+203.0,WB1,GEO_1_1,35.859781768108576,34.194612452805416,,,,eb_n0_below_demodulation_threshold,46.216437633919014,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452805416,256.0,4FSK,1/4 LDPC,,68.71643763391904,2000.0,QPSK,1/2 LDPC,
+203.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+203.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+204.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+204.0,WB1,GEO_1_1,35.85978176859173,34.194612452814454,,,,eb_n0_below_demodulation_threshold,46.21643763392808,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452814454,256.0,4FSK,1/4 LDPC,,68.71643763392808,2000.0,QPSK,1/2 LDPC,
+204.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+204.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+205.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+205.0,WB1,GEO_1_1,35.85978176907489,34.19461245282349,,,,eb_n0_below_demodulation_threshold,46.21643763393712,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245282349,256.0,4FSK,1/4 LDPC,,68.71643763393712,2000.0,QPSK,1/2 LDPC,
+205.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+205.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+206.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+206.0,WB1,GEO_1_1,35.85978176955807,34.19461245283259,,,,eb_n0_below_demodulation_threshold,46.216437633946185,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245283259,256.0,4FSK,1/4 LDPC,,68.71643763394621,2000.0,QPSK,1/2 LDPC,
+206.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+206.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+207.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+207.0,WB1,GEO_1_1,35.85978177004122,34.194612452841625,,,,eb_n0_below_demodulation_threshold,46.21643763395525,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452841625,256.0,4FSK,1/4 LDPC,,68.71643763395525,2000.0,QPSK,1/2 LDPC,
+207.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+207.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+208.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+208.0,WB1,GEO_1_1,35.85978177052437,34.19461245285066,,,,eb_n0_below_demodulation_threshold,46.21643763396426,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245285066,256.0,4FSK,1/4 LDPC,,68.71643763396429,2000.0,QPSK,1/2 LDPC,
+208.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+208.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+209.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+209.0,WB1,GEO_1_1,35.85978177100754,34.1946124528597,,,,eb_n0_below_demodulation_threshold,46.21643763397333,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124528597,256.0,4FSK,1/4 LDPC,,68.71643763397333,2000.0,QPSK,1/2 LDPC,
+209.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+209.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+210.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+210.0,WB1,GEO_1_1,35.859781771490724,34.194612452868796,,,,eb_n0_below_demodulation_threshold,46.216437633982395,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452868796,256.0,4FSK,1/4 LDPC,,68.71643763398242,2000.0,QPSK,1/2 LDPC,
+210.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+210.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+211.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+211.0,WB1,GEO_1_1,35.85978177197387,34.194612452877834,,,,eb_n0_below_demodulation_threshold,46.21643763399146,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452877834,256.0,4FSK,1/4 LDPC,,68.71643763399146,2000.0,QPSK,1/2 LDPC,
+211.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+211.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+212.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+212.0,WB1,GEO_1_1,35.85978177245706,34.19461245288687,,,,eb_n0_below_demodulation_threshold,46.2164376340005,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245288687,256.0,4FSK,1/4 LDPC,,68.7164376340005,2000.0,QPSK,1/2 LDPC,
+212.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+212.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+213.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+213.0,WB1,GEO_1_1,35.85978177294023,34.19461245289597,,,,eb_n0_below_demodulation_threshold,46.216437634009566,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245289597,256.0,4FSK,1/4 LDPC,,68.7164376340096,2000.0,QPSK,1/2 LDPC,
+213.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+213.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+214.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+214.0,WB1,GEO_1_1,35.859781773423386,34.194612452905005,,,,eb_n0_below_demodulation_threshold,46.21643763401863,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452905005,256.0,4FSK,1/4 LDPC,,68.71643763401863,2000.0,QPSK,1/2 LDPC,
+214.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+214.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+215.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+215.0,WB1,GEO_1_1,35.859781773906576,34.19461245291404,,,,eb_n0_below_demodulation_threshold,46.21643763402767,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245291404,256.0,4FSK,1/4 LDPC,,68.71643763402767,2000.0,QPSK,1/2 LDPC,
+215.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+215.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+216.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+216.0,WB1,GEO_1_1,35.85978177438976,34.19461245292314,,,,eb_n0_below_demodulation_threshold,46.21643763403674,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245292314,256.0,4FSK,1/4 LDPC,,68.71643763403677,2000.0,QPSK,1/2 LDPC,
+216.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+216.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+217.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+217.0,WB1,GEO_1_1,35.85978177487296,34.194612452932176,,,,eb_n0_below_demodulation_threshold,46.216437634045775,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452932176,256.0,4FSK,1/4 LDPC,,68.7164376340458,2000.0,QPSK,1/2 LDPC,
+217.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+217.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+218.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+218.0,WB1,GEO_1_1,35.85978177535615,34.194612452941215,,,,eb_n0_below_demodulation_threshold,46.21643763405484,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452941215,256.0,4FSK,1/4 LDPC,,68.71643763405484,2000.0,QPSK,1/2 LDPC,
+218.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+218.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+219.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+219.0,WB1,GEO_1_1,35.8597817758393,34.19461245295025,,,,eb_n0_below_demodulation_threshold,46.21643763406388,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245295025,256.0,4FSK,1/4 LDPC,,68.71643763406388,2000.0,QPSK,1/2 LDPC,
+219.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+219.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+220.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+220.0,WB1,GEO_1_1,35.859781776322485,34.19461245295935,,,,eb_n0_below_demodulation_threshold,46.216437634072946,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245295935,256.0,4FSK,1/4 LDPC,,68.71643763407297,2000.0,QPSK,1/2 LDPC,
+220.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+220.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+221.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+221.0,WB1,GEO_1_1,35.859781776805676,34.194612452968386,,,,eb_n0_below_demodulation_threshold,46.21643763408201,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452968386,256.0,4FSK,1/4 LDPC,,68.71643763408201,2000.0,QPSK,1/2 LDPC,
+221.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+221.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+222.0,XW,,,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite,,,,,no_visible_satellite
+222.0,WB1,GEO_1_1,35.85978177728886,34.194612452977424,,,,eb_n0_below_demodulation_threshold,46.21643763409105,9.6,π/4-DBPSK,1/4 LDPC,,58.194612452977424,256.0,4FSK,1/4 LDPC,,68.71643763409105,2000.0,QPSK,1/2 LDPC,
+222.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+222.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+223.0,XW,LEO_Tilted_0_1,0.027860705353246657,49.33350064137301,9.6,π/4-DBPSK,1/4 LDPC,,52.855325822486634,9.6,π/4-DBPSK,1/4 LDPC,,49.33350064137301,32.0,π/4-DBPSK,1/4 LDPC,,52.855325822486634,64.0,π/4-DBPSK,1/4 LDPC,
+223.0,WB1,GEO_1_1,35.859781777772035,34.19461245298652,,,,eb_n0_below_demodulation_threshold,46.21643763410012,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245298652,256.0,4FSK,1/4 LDPC,,68.71643763410015,2000.0,QPSK,1/2 LDPC,
+223.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+223.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+224.0,XW,LEO_Tilted_0_1,0.06689072187162773,49.342912610594254,9.6,π/4-DBPSK,1/4 LDPC,,52.86473779170788,9.6,π/4-DBPSK,1/4 LDPC,,49.342912610594254,32.0,π/4-DBPSK,1/4 LDPC,,52.86473779170788,64.0,π/4-DBPSK,1/4 LDPC,
+224.0,WB1,GEO_1_1,35.85978177825522,34.19461245299556,,,,eb_n0_below_demodulation_threshold,46.216437634109184,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245299556,256.0,4FSK,1/4 LDPC,,68.71643763410918,2000.0,QPSK,1/2 LDPC,
+224.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+224.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+225.0,XW,LEO_Tilted_0_1,0.10592539800705529,49.352325782049576,9.6,π/4-DBPSK,1/4 LDPC,,52.8741509631632,9.6,π/4-DBPSK,1/4 LDPC,,49.352325782049576,32.0,π/4-DBPSK,1/4 LDPC,,52.8741509631632,64.0,π/4-DBPSK,1/4 LDPC,
+225.0,WB1,GEO_1_1,35.85978177873846,34.19461245300465,,,,eb_n0_below_demodulation_threshold,46.21643763411825,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245300465,256.0,4FSK,1/4 LDPC,,68.71643763411828,2000.0,QPSK,1/2 LDPC,
+225.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+225.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+226.0,XW,LEO_Tilted_0_1,0.14496461394169388,49.46174011174682,9.6,π/4-DBPSK,1/4 LDPC,,52.98356529286042,9.6,π/4-DBPSK,1/4 LDPC,,49.46174011174682,32.0,π/4-DBPSK,1/4 LDPC,,52.98356529286042,64.0,π/4-DBPSK,1/4 LDPC,
+226.0,WB1,GEO_1_1,35.85978177922164,34.19461245301369,,,,eb_n0_below_demodulation_threshold,46.21643763412732,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245301369,256.0,4FSK,1/4 LDPC,,68.71643763412732,2000.0,QPSK,1/2 LDPC,
+226.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+226.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+227.0,XW,LEO_Tilted_0_1,0.18400824866075746,49.47115555539534,9.6,π/4-DBPSK,1/4 LDPC,,52.99298073650894,9.6,π/4-DBPSK,1/4 LDPC,,49.47115555539534,32.0,π/4-DBPSK,1/4 LDPC,,52.99298073650894,64.0,π/4-DBPSK,1/4 LDPC,
+227.0,WB1,GEO_1_1,35.85978177970483,34.19461245302273,,,,eb_n0_below_demodulation_threshold,46.21643763413633,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245302273,256.0,4FSK,1/4 LDPC,,68.71643763413635,2000.0,QPSK,1/2 LDPC,
+227.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+227.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+228.0,XW,LEO_Tilted_0_1,0.22305617991893506,49.48057206839857,9.6,π/4-DBPSK,1/4 LDPC,,53.0023972495122,9.6,π/4-DBPSK,1/4 LDPC,,49.48057206839857,32.0,π/4-DBPSK,1/4 LDPC,,53.0023972495122,64.0,π/4-DBPSK,1/4 LDPC,
+228.0,WB1,GEO_1_1,35.85978178018804,34.194612453031766,,,,eb_n0_below_demodulation_threshold,46.21643763414539,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453031766,256.0,4FSK,1/4 LDPC,,68.7164376341454,2000.0,QPSK,1/2 LDPC,
+228.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+228.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+229.0,XW,LEO_Tilted_0_1,0.2621082842560594,49.48998960585857,9.6,π/4-DBPSK,1/4 LDPC,,53.011814786972195,9.6,π/4-DBPSK,1/4 LDPC,,49.48998960585857,32.0,π/4-DBPSK,1/4 LDPC,,53.011814786972195,64.0,π/4-DBPSK,1/4 LDPC,
+229.0,WB1,GEO_1_1,35.859781780671206,34.194612453040804,,,,eb_n0_below_demodulation_threshold,46.21643763415443,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453040804,256.0,4FSK,1/4 LDPC,,68.71643763415443,2000.0,QPSK,1/2 LDPC,
+229.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+229.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+230.0,XW,LEO_Tilted_0_1,0.3011644369684826,49.49940812256946,9.6,π/4-DBPSK,1/4 LDPC,,53.02123330368309,9.6,π/4-DBPSK,1/4 LDPC,,49.49940812256946,32.0,π/4-DBPSK,1/4 LDPC,,53.02123330368309,64.0,π/4-DBPSK,1/4 LDPC,
+230.0,WB1,GEO_1_1,35.859781781154425,34.1946124530499,,,,eb_n0_below_demodulation_threshold,46.2164376341635,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124530499,256.0,4FSK,1/4 LDPC,,68.71643763416353,2000.0,QPSK,1/2 LDPC,
+230.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+230.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+231.0,XW,LEO_Tilted_0_1,0.34022451211401183,49.60882757301974,9.6,π/4-DBPSK,1/4 LDPC,,53.130652754133365,9.6,π/4-DBPSK,1/4 LDPC,,49.60882757301974,32.0,π/4-DBPSK,1/4 LDPC,,53.130652754133365,64.0,π/4-DBPSK,1/4 LDPC,
+231.0,WB1,GEO_1_1,35.85978178163763,34.19461245305894,,,,eb_n0_below_demodulation_threshold,46.216437634172564,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245305894,256.0,4FSK,1/4 LDPC,,68.71643763417256,2000.0,QPSK,1/2 LDPC,
+231.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+231.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+232.0,XW,LEO_Tilted_0_1,0.3792883824939781,49.61824791138821,9.6,π/4-DBPSK,1/4 LDPC,,53.14007309250184,9.6,π/4-DBPSK,1/4 LDPC,,49.61824791138821,32.0,π/4-DBPSK,1/4 LDPC,,53.14007309250184,64.0,π/4-DBPSK,1/4 LDPC,
+232.0,WB1,GEO_1_1,35.85978178212085,34.19461245306803,,,,eb_n0_below_demodulation_threshold,46.21643763418163,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245306803,256.0,4FSK,1/4 LDPC,,68.71643763418166,2000.0,QPSK,1/2 LDPC,
+232.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+232.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+233.0,XW,LEO_Tilted_0_1,0.41835591965294183,49.627669091544874,9.6,π/4-DBPSK,1/4 LDPC,,53.1494942726585,9.6,π/4-DBPSK,1/4 LDPC,,49.627669091544874,32.0,π/4-DBPSK,1/4 LDPC,,53.1494942726585,64.0,π/4-DBPSK,1/4 LDPC,
+233.0,WB1,GEO_1_1,35.85978178260403,34.19461245307707,,,,eb_n0_below_demodulation_threshold,46.2164376341907,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245307707,256.0,4FSK,1/4 LDPC,,68.7164376341907,2000.0,QPSK,1/2 LDPC,
+233.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+233.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+234.0,XW,LEO_Tilted_0_1,0.45742699386143154,49.63709106704738,9.6,π/4-DBPSK,1/4 LDPC,,53.158916248161006,9.6,π/4-DBPSK,1/4 LDPC,,49.63709106704738,32.0,π/4-DBPSK,1/4 LDPC,,53.158916248161006,64.0,π/4-DBPSK,1/4 LDPC,
+234.0,WB1,GEO_1_1,35.85978178308723,34.19461245308611,,,,eb_n0_below_demodulation_threshold,46.216437634199735,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245308611,256.0,4FSK,1/4 LDPC,,68.71643763419974,2000.0,QPSK,1/2 LDPC,
+234.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+234.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+235.0,XW,LEO_Tilted_0_1,0.4965014741157433,49.64651379114159,9.6,π/4-DBPSK,1/4 LDPC,,53.16833897225521,9.6,π/4-DBPSK,1/4 LDPC,,49.64651379114159,32.0,π/4-DBPSK,1/4 LDPC,,53.16833897225521,64.0,π/4-DBPSK,1/4 LDPC,
+235.0,WB1,GEO_1_1,35.85978178357045,34.1946124530952,,,,eb_n0_below_demodulation_threshold,46.2164376342088,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124530952,256.0,4FSK,1/4 LDPC,,68.71643763420883,2000.0,QPSK,1/2 LDPC,
+235.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+235.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+236.0,XW,LEO_Tilted_0_1,0.5355792281205939,49.75593721675821,9.6,π/4-DBPSK,1/4 LDPC,,53.27776239787184,9.6,π/4-DBPSK,1/4 LDPC,,49.75593721675821,32.0,π/4-DBPSK,1/4 LDPC,,53.27776239787184,64.0,π/4-DBPSK,1/4 LDPC,
+236.0,WB1,GEO_1_1,35.85978178405365,34.19461245310424,,,,eb_n0_below_demodulation_threshold,46.21643763421787,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245310424,256.0,4FSK,1/4 LDPC,,68.71643763421787,2000.0,QPSK,1/2 LDPC,
+236.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+236.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+237.0,XW,LEO_Tilted_0_1,0.5746601222888947,49.76536129651353,9.6,π/4-DBPSK,1/4 LDPC,,53.28718647762716,9.6,π/4-DBPSK,1/4 LDPC,,49.76536129651353,32.0,π/4-DBPSK,1/4 LDPC,,53.28718647762716,64.0,π/4-DBPSK,1/4 LDPC,
+237.0,WB1,GEO_1_1,35.85978178453686,34.19461245311328,,,,eb_n0_below_demodulation_threshold,46.21643763422691,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245311328,256.0,4FSK,1/4 LDPC,,68.7164376342269,2000.0,QPSK,1/2 LDPC,
+237.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+237.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+238.0,XW,LEO_Tilted_0_1,0.6137440217242464,49.774785982705595,9.6,π/4-DBPSK,1/4 LDPC,,53.29661116381922,9.6,π/4-DBPSK,1/4 LDPC,,49.774785982705595,32.0,π/4-DBPSK,1/4 LDPC,,53.29661116381922,64.0,π/4-DBPSK,1/4 LDPC,
+238.0,WB1,GEO_1_1,35.85978178502008,34.194612453122375,,,,eb_n0_below_demodulation_threshold,46.216437634235945,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453122375,256.0,4FSK,1/4 LDPC,,68.71643763423594,2000.0,QPSK,1/2 LDPC,
+238.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+238.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+239.0,XW,LEO_Tilted_0_1,0.6528307902196028,49.7842112273151,9.6,π/4-DBPSK,1/4 LDPC,,53.306036408428724,9.6,π/4-DBPSK,1/4 LDPC,,49.7842112273151,32.0,π/4-DBPSK,1/4 LDPC,,53.306036408428724,64.0,π/4-DBPSK,1/4 LDPC,
+239.0,WB1,GEO_1_1,35.85978178550331,34.19461245313141,,,,eb_n0_below_demodulation_threshold,46.21643763424501,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245313141,256.0,4FSK,1/4 LDPC,,68.71643763424504,2000.0,QPSK,1/2 LDPC,
+239.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+239.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+240.0,XW,LEO_Tilted_0_1,0.691920290245153,49.79363698200271,9.6,π/4-DBPSK,1/4 LDPC,,53.31546216311634,9.6,π/4-DBPSK,1/4 LDPC,,49.79363698200271,32.0,π/4-DBPSK,1/4 LDPC,,53.31546216311634,64.0,π/4-DBPSK,1/4 LDPC,
+240.0,WB1,GEO_1_1,35.85978178598651,34.19461245314045,,,,eb_n0_below_demodulation_threshold,46.21643763425408,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245314045,256.0,4FSK,1/4 LDPC,,68.71643763425408,2000.0,QPSK,1/2 LDPC,
+240.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+240.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+241.0,XW,LEO_Tilted_0_1,0.7310123829360363,49.80306319810725,9.6,π/4-DBPSK,1/4 LDPC,,53.32488837922088,128.0,4FSK,1/4 LDPC,,49.80306319810725,32.0,π/4-DBPSK,1/4 LDPC,,53.32488837922088,128.0,4FSK,1/4 LDPC,
+241.0,WB1,GEO_1_1,35.859781786469725,34.19461245314949,,,,eb_n0_below_demodulation_threshold,46.216437634263116,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245314949,256.0,4FSK,1/4 LDPC,,68.71643763426312,2000.0,QPSK,1/2 LDPC,
+241.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+241.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+242.0,XW,LEO_Tilted_0_1,0.7701069280898997,49.9124898266457,9.6,π/4-DBPSK,1/4 LDPC,,53.434315007759324,128.0,4FSK,1/4 LDPC,,49.9124898266457,64.0,π/4-DBPSK,1/4 LDPC,,53.434315007759324,128.0,4FSK,1/4 LDPC,
+242.0,WB1,GEO_1_1,35.85978178695297,34.194612453158584,,,,eb_n0_below_demodulation_threshold,46.21643763427218,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453158584,256.0,4FSK,1/4 LDPC,,68.71643763427221,2000.0,QPSK,1/2 LDPC,
+242.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+242.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+243.0,XW,LEO_Tilted_0_1,0.8092037841535116,49.92191681831059,9.6,π/4-DBPSK,1/4 LDPC,,53.44374199942422,128.0,4FSK,1/4 LDPC,,49.92191681831059,64.0,π/4-DBPSK,1/4 LDPC,,53.44374199942422,128.0,4FSK,1/4 LDPC,
+243.0,WB1,GEO_1_1,35.85978178743617,34.19461245316762,,,,eb_n0_below_demodulation_threshold,46.21643763428125,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245316762,256.0,4FSK,1/4 LDPC,,68.71643763428125,2000.0,QPSK,1/2 LDPC,
+243.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+243.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+244.0,XW,LEO_Tilted_0_1,0.8483028082158128,49.93134412346947,9.6,π/4-DBPSK,1/4 LDPC,,53.4531693045831,128.0,4FSK,1/4 LDPC,,49.93134412346947,64.0,π/4-DBPSK,1/4 LDPC,,53.4531693045831,128.0,4FSK,1/4 LDPC,
+244.0,WB1,GEO_1_1,35.85978178791941,34.19461245317666,,,,eb_n0_below_demodulation_threshold,46.21643763429029,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245317666,256.0,4FSK,1/4 LDPC,,68.71643763429029,2000.0,QPSK,1/2 LDPC,
+244.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+244.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+245.0,XW,LEO_Tilted_0_1,0.887403855994605,49.94077169216217,9.6,π/4-DBPSK,1/4 LDPC,,53.4625968732758,128.0,4FSK,1/4 LDPC,,49.94077169216217,64.0,π/4-DBPSK,1/4 LDPC,,53.4625968732758,128.0,4FSK,1/4 LDPC,
+245.0,WB1,GEO_1_1,35.85978178840262,34.194612453185755,,,,eb_n0_below_demodulation_threshold,46.21643763429935,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453185755,256.0,4FSK,1/4 LDPC,,68.71643763429938,2000.0,QPSK,1/2 LDPC,
+245.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+245.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+246.0,XW,LEO_Tilted_0_1,0.9265067818349451,49.95019947410128,9.6,π/4-DBPSK,1/4 LDPC,,53.47202465521491,128.0,4FSK,1/4 LDPC,,49.95019947410128,64.0,π/4-DBPSK,1/4 LDPC,,53.47202465521491,128.0,4FSK,1/4 LDPC,
+246.0,WB1,GEO_1_1,35.85978178888587,34.19461245319479,,,,eb_n0_below_demodulation_threshold,46.21643763430842,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245319479,256.0,4FSK,1/4 LDPC,,68.71643763430842,2000.0,QPSK,1/2 LDPC,
+246.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+246.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+247.0,XW,LEO_Tilted_0_1,0.9656114386912971,50.0596274186687,9.6,π/4-DBPSK,1/4 LDPC,,53.581452599782324,128.0,4FSK,1/4 LDPC,,50.0596274186687,64.0,π/4-DBPSK,1/4 LDPC,,53.581452599782324,128.0,4FSK,1/4 LDPC,
+247.0,WB1,GEO_1_1,35.859781789369066,34.19461245320389,,,,eb_n0_below_demodulation_threshold,46.21643763431749,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245320389,256.0,4FSK,1/4 LDPC,,68.71643763431751,2000.0,QPSK,1/2 LDPC,
+247.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+247.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+248.0,XW,LEO_Tilted_0_1,1.0047176781271248,50.06905547491627,9.6,π/4-DBPSK,1/4 LDPC,,53.590880656029896,128.0,4FSK,1/4 LDPC,,50.06905547491627,64.0,π/4-DBPSK,1/4 LDPC,,53.590880656029896,128.0,4FSK,1/4 LDPC,
+248.0,WB1,GEO_1_1,35.85978178985229,34.194612453212926,,,,eb_n0_below_demodulation_threshold,46.21643763432655,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453212926,256.0,4FSK,1/4 LDPC,,68.71643763432655,2000.0,QPSK,1/2 LDPC,
+248.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+248.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+249.0,XW,LEO_Tilted_0_1,1.043825350296723,50.07848359156236,9.6,π/4-DBPSK,1/4 LDPC,,53.60030877267599,128.0,4FSK,1/4 LDPC,,50.07848359156236,64.0,π/4-DBPSK,1/4 LDPC,,53.60030877267599,128.0,4FSK,1/4 LDPC,
+249.0,WB1,GEO_1_1,35.859781790335504,34.194612453221964,,,,eb_n0_below_demodulation_threshold,46.21643763433559,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453221964,256.0,4FSK,1/4 LDPC,,68.71643763433559,2000.0,QPSK,1/2 LDPC,
+249.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+249.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+250.0,XW,LEO_Tilted_0_1,1.0829343039451287,50.08791171699244,9.6,π/4-DBPSK,1/4 LDPC,,53.609736898106064,128.0,4FSK,1/4 LDPC,,50.08791171699244,64.0,π/4-DBPSK,1/4 LDPC,,53.609736898106064,128.0,4FSK,1/4 LDPC,
+250.0,WB1,GEO_1_1,35.85978179081878,34.194612453231,,,,eb_n0_below_demodulation_threshold,46.21643763434463,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453231,256.0,4FSK,1/4 LDPC,,68.71643763434463,2000.0,QPSK,1/2 LDPC,
+250.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+250.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+251.0,XW,LEO_Tilted_0_1,1.1220443863896004,50.09733979925568,9.6,π/4-DBPSK,1/4 LDPC,,53.619164980369305,128.0,4FSK,1/4 LDPC,,50.09733979925568,64.0,π/4-DBPSK,1/4 LDPC,,53.7191649803693,128.0,4FSK,1/4 LDPC,
+251.0,WB1,GEO_1_1,35.859781791301984,34.1946124532401,,,,eb_n0_below_demodulation_threshold,46.216437634353724,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124532401,256.0,4FSK,1/4 LDPC,,68.71643763435372,2000.0,QPSK,1/2 LDPC,
+251.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+251.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+252.0,XW,LEO_Tilted_0_1,1.1611554435193756,50.106767786065575,9.6,π/4-DBPSK,1/4 LDPC,,53.6285929671792,128.0,4FSK,1/4 LDPC,,50.106767786065575,64.0,π/4-DBPSK,1/4 LDPC,,53.728592967179196,128.0,4FSK,1/4 LDPC,
+252.0,WB1,GEO_1_1,35.85978179178524,34.194612453249135,,,,eb_n0_below_demodulation_threshold,46.216437634362734,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453249135,256.0,4FSK,1/4 LDPC,,68.71643763436276,2000.0,QPSK,1/2 LDPC,
+252.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+252.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+253.0,XW,LEO_Tilted_0_1,1.200267319776382,50.216195624796256,9.6,π/4-DBPSK,1/4 LDPC,,53.73802080590988,128.0,4FSK,1/4 LDPC,,50.216195624796256,64.0,π/4-DBPSK,1/4 LDPC,,53.83802080590988,128.0,4FSK,1/4 LDPC,
+253.0,WB1,GEO_1_1,35.859781792268485,34.19461245325817,,,,eb_n0_below_demodulation_threshold,46.2164376343718,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245325817,256.0,4FSK,1/4 LDPC,,68.7164376343718,2000.0,QPSK,1/2 LDPC,
+253.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+253.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+254.0,XW,LEO_Tilted_0_1,1.239379858160239,50.22562326248445,9.6,π/4-DBPSK,1/4 LDPC,,53.747448443598074,128.0,4FSK,1/4 LDPC,,50.22562326248445,64.0,π/4-DBPSK,1/4 LDPC,,53.84744844359807,128.0,4FSK,1/4 LDPC,
+254.0,WB1,GEO_1_1,35.85978179275173,34.19461245326727,,,,eb_n0_below_demodulation_threshold,46.21643763438087,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245326727,256.0,4FSK,1/4 LDPC,,68.7164376343809,2000.0,QPSK,1/2 LDPC,
+254.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+254.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+255.0,XW,LEO_Tilted_0_1,1.2784929001977678,50.23505064582312,9.6,π/4-DBPSK,1/4 LDPC,,53.75687582693669,128.0,4FSK,1/4 LDPC,,50.23505064582312,64.0,π/4-DBPSK,1/4 LDPC,,53.85687582693669,128.0,4FSK,1/4 LDPC,
+255.0,WB1,GEO_1_1,35.859781793234944,34.19461245327631,,,,eb_n0_below_demodulation_threshold,46.21643763438993,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245327631,256.0,4FSK,1/4 LDPC,,68.71643763438993,2000.0,QPSK,1/2 LDPC,
+255.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+255.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+256.0,XW,LEO_Tilted_0_1,1.3176062859590625,50.244477721165964,9.6,π/4-DBPSK,1/4 LDPC,,53.76630290227959,128.0,4FSK,1/4 LDPC,,50.244477721165964,64.0,π/4-DBPSK,1/4 LDPC,,53.866302902279585,128.0,4FSK,1/4 LDPC,
+256.0,WB1,GEO_1_1,35.85978179371818,34.194612453285345,,,,eb_n0_below_demodulation_threshold,46.21643763439897,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453285345,256.0,4FSK,1/4 LDPC,,68.71643763439897,2000.0,QPSK,1/2 LDPC,
+256.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+256.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+257.0,XW,LEO_Tilted_0_1,1.3567198540226115,50.25390443452031,9.6,π/4-DBPSK,1/4 LDPC,,53.775729615633935,128.0,4FSK,1/4 LDPC,,50.25390443452031,64.0,π/4-DBPSK,1/4 LDPC,,53.87572961563393,128.0,4FSK,1/4 LDPC,
+257.0,WB1,GEO_1_1,35.85978179420142,34.19461245329444,,,,eb_n0_below_demodulation_threshold,46.21643763440804,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245329444,256.0,4FSK,1/4 LDPC,,68.71643763440807,2000.0,QPSK,1/2 LDPC,
+257.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+257.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+258.0,XW,LEO_Tilted_0_1,1.3958334414868465,50.363330731550406,9.6,π/4-DBPSK,1/4 LDPC,,53.88515591266403,128.0,4FSK,1/4 LDPC,,50.363330731550406,64.0,π/4-DBPSK,1/4 LDPC,,53.98515591266403,128.0,4FSK,1/4 LDPC,
+258.0,WB1,GEO_1_1,35.85978179468468,34.19461245330348,,,,eb_n0_below_demodulation_threshold,46.216437634417105,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245330348,256.0,4FSK,1/4 LDPC,,68.7164376344171,2000.0,QPSK,1/2 LDPC,
+258.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+258.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+259.0,XW,LEO_Tilted_0_1,1.4349468839460637,50.372756557572814,9.6,π/4-DBPSK,1/4 LDPC,,53.89458173868644,128.0,4FSK,1/4 LDPC,,50.372756557572814,64.0,π/4-DBPSK,1/4 LDPC,,53.994581738686435,128.0,4FSK,1/4 LDPC,
+259.0,WB1,GEO_1_1,35.85978179516792,34.194612453312516,,,,eb_n0_below_demodulation_threshold,46.21643763442614,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453312516,256.0,4FSK,1/4 LDPC,,68.71643763442614,2000.0,QPSK,1/2 LDPC,
+259.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+259.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+260.0,XW,LEO_Tilted_0_1,1.4740600154901566,50.38218185755687,9.6,π/4-DBPSK,1/4 LDPC,,53.9040070386705,128.0,4FSK,1/4 LDPC,,50.38218185755687,64.0,π/4-DBPSK,1/4 LDPC,,54.004007038670494,128.0,4FSK,1/4 LDPC,
+260.0,WB1,GEO_1_1,35.85978179565117,34.19461245332161,,,,eb_n0_below_demodulation_threshold,46.21643763443521,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245332161,256.0,4FSK,1/4 LDPC,,68.71643763443524,2000.0,QPSK,1/2 LDPC,
+260.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+260.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+261.0,XW,LEO_Tilted_0_1,1.5131726686901341,50.391606576122626,9.6,π/4-DBPSK,1/4 LDPC,,53.91343175723625,128.0,4FSK,1/4 LDPC,,50.391606576122626,64.0,π/4-DBPSK,1/4 LDPC,,54.01343175723625,128.0,4FSK,1/4 LDPC,
+261.0,WB1,GEO_1_1,35.85978179613444,34.19461245333065,,,,eb_n0_below_demodulation_threshold,46.216437634444276,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245333065,256.0,4FSK,1/4 LDPC,,68.71643763444428,2000.0,QPSK,1/2 LDPC,
+261.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+261.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+262.0,XW,LEO_Tilted_0_1,1.5522846745911998,50.40103065753971,9.6,π/4-DBPSK,1/4 LDPC,,53.922855838653334,128.0,4FSK,1/4 LDPC,,50.40103065753971,64.0,π/4-DBPSK,1/4 LDPC,,54.02285583865333,128.0,4FSK,1/4 LDPC,
+262.0,WB1,GEO_1_1,35.859781796617696,34.194612453339744,,,,eb_n0_below_demodulation_threshold,46.21643763445334,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453339744,256.0,4FSK,1/4 LDPC,,68.71643763445337,2000.0,QPSK,1/2 LDPC,
+262.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+262.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+263.0,XW,LEO_Tilted_0_1,1.5913958626983191,50.41045404572492,9.6,π/4-DBPSK,1/4 LDPC,,53.932279226838546,128.0,4FSK,1/4 LDPC,,50.41045404572492,64.0,π/4-DBPSK,1/4 LDPC,,54.03227922683854,128.0,4FSK,1/4 LDPC,
+263.0,WB1,GEO_1_1,35.859781797100936,34.19461245334878,,,,eb_n0_below_demodulation_threshold,46.21643763446241,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245334878,256.0,4FSK,1/4 LDPC,,68.71643763446241,2000.0,QPSK,1/2 LDPC,
+263.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+263.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+264.0,XW,LEO_Tilted_0_1,1.6305060609747624,50.51987668424286,9.6,π/4-DBPSK,1/4 LDPC,,54.04170186535649,128.0,4FSK,1/4 LDPC,,50.51987668424286,64.0,π/4-DBPSK,1/4 LDPC,,54.14170186535648,128.0,4FSK,1/4 LDPC,
+264.0,WB1,GEO_1_1,35.85978179758417,34.19461245335782,,,,eb_n0_below_demodulation_threshold,46.21643763447142,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245335782,256.0,4FSK,1/4 LDPC,,68.71643763447145,2000.0,QPSK,1/2 LDPC,
+264.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+264.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+265.0,XW,LEO_Tilted_0_1,1.6696150958231346,50.529298516302305,9.6,π/4-DBPSK,1/4 LDPC,,54.05112369741593,128.0,4FSK,1/4 LDPC,,50.529298516302305,64.0,π/4-DBPSK,1/4 LDPC,,54.151123697415926,128.0,4FSK,1/4 LDPC,
+265.0,WB1,GEO_1_1,35.85978179806744,34.19461245336686,,,,eb_n0_below_demodulation_threshold,46.216437634480485,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245336686,256.0,4FSK,1/4 LDPC,,68.71643763448049,2000.0,QPSK,1/2 LDPC,
+265.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+265.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+266.0,XW,LEO_Tilted_0_1,1.7087227920849886,50.53871948475688,9.6,π/4-DBPSK,1/4 LDPC,,54.06054466587051,128.0,4FSK,1/4 LDPC,,50.53871948475688,64.0,π/4-DBPSK,1/4 LDPC,,54.1605446658705,128.0,4FSK,1/4 LDPC,
+266.0,WB1,GEO_1_1,35.859781798550685,34.194612453375896,,,,eb_n0_below_demodulation_threshold,46.21643763448952,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453375896,256.0,4FSK,1/4 LDPC,,68.71643763448952,2000.0,QPSK,1/2 LDPC,
+266.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+266.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+267.0,XW,LEO_Tilted_0_1,1.7478289730219183,50.548139532101885,9.6,π/4-DBPSK,1/4 LDPC,,54.06996471321551,128.0,4FSK,1/4 LDPC,,50.548139532101885,64.0,π/4-DBPSK,1/4 LDPC,,54.169964713215506,128.0,4FSK,1/4 LDPC,
+267.0,WB1,GEO_1_1,35.85978179903398,34.19461245338499,,,,eb_n0_below_demodulation_threshold,46.21643763449859,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245338499,256.0,4FSK,1/4 LDPC,,68.71643763449862,2000.0,QPSK,1/2 LDPC,
+267.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+267.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+268.0,XW,LEO_Tilted_0_1,1.7869334603137226,50.55755860047452,9.6,π/4-DBPSK,1/4 LDPC,,54.07938378158815,128.0,4FSK,1/4 LDPC,,50.55755860047452,64.0,π/4-DBPSK,1/4 LDPC,,54.17938378158814,128.0,4FSK,1/4 LDPC,
+268.0,WB1,GEO_1_1,35.85978179951719,34.19461245339403,,,,eb_n0_below_demodulation_threshold,46.216437634507656,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245339403,256.0,4FSK,1/4 LDPC,,68.71643763450766,2000.0,QPSK,1/2 LDPC,
+268.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+268.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+269.0,XW,LEO_Tilted_0_1,1.8260360740455164,50.66697663165178,9.6,π/4-DBPSK,1/4 LDPC,,54.188801812765405,128.0,4FSK,1/4 LDPC,,50.66697663165178,64.0,π/4-DBPSK,1/4 LDPC,,54.28880181276543,128.0,4FSK,1/4 LDPC,
+269.0,WB1,GEO_1_1,35.859781800000476,34.194612453403124,,,,eb_n0_below_demodulation_threshold,46.21643763451672,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453403124,256.0,4FSK,1/4 LDPC,,68.71643763451675,2000.0,QPSK,1/2 LDPC,
+269.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+269.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+270.0,XW,LEO_Tilted_0_1,1.865136632695454,50.67639356704859,9.6,π/4-DBPSK,1/4 LDPC,,54.19821874816222,128.0,4FSK,1/4 LDPC,,50.67639356704859,64.0,π/4-DBPSK,1/4 LDPC,,54.29821874816224,128.0,4FSK,1/4 LDPC,
+270.0,WB1,GEO_1_1,35.859781800483745,34.19461245341216,,,,eb_n0_below_demodulation_threshold,46.21643763452579,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245341216,256.0,4FSK,1/4 LDPC,,68.71643763452579,2000.0,QPSK,1/2 LDPC,
+270.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+270.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+271.0,XW,LEO_Tilted_0_1,1.9042349531261498,50.68580934771671,9.6,π/4-DBPSK,1/4 LDPC,,54.20763452883034,128.0,4FSK,1/4 LDPC,,50.68580934771671,64.0,π/4-DBPSK,1/4 LDPC,,54.30763452883036,128.0,4FSK,1/4 LDPC,
+271.0,WB1,GEO_1_1,35.85978180096699,34.1946124534212,,,,eb_n0_below_demodulation_threshold,46.21643763453483,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124534212,256.0,4FSK,1/4 LDPC,,68.71643763453483,2000.0,QPSK,1/2 LDPC,
+271.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+271.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+272.0,XW,LEO_Tilted_0_1,1.9433308505839466,50.695223914345775,9.6,π/4-DBPSK,1/4 LDPC,,54.2170490954594,128.0,4FSK,1/4 LDPC,,50.695223914345775,64.0,π/4-DBPSK,1/4 LDPC,,54.317049095459424,128.0,4FSK,1/4 LDPC,
+272.0,WB1,GEO_1_1,35.85978180145027,34.194612453430295,,,,eb_n0_below_demodulation_threshold,46.216437634543894,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453430295,256.0,4FSK,1/4 LDPC,,68.71643763454392,2000.0,QPSK,1/2 LDPC,
+272.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+272.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+273.0,XW,LEO_Tilted_0_1,1.982424138668734,50.70463720725655,9.6,π/4-DBPSK,1/4 LDPC,,54.22646238837018,128.0,4FSK,1/4 LDPC,,50.70463720725655,64.0,π/4-DBPSK,1/4 LDPC,,54.3264623883702,128.0,4FSK,1/4 LDPC,
+273.0,WB1,GEO_1_1,35.85978180193353,34.19461245343933,,,,eb_n0_below_demodulation_threshold,46.21643763455296,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245343933,256.0,4FSK,1/4 LDPC,,68.71643763455296,2000.0,QPSK,1/2 LDPC,
+273.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+273.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+274.0,XW,LEO_Tilted_0_1,2.021514629350182,50.7140491664064,9.6,π/4-DBPSK,1/4 LDPC,,54.235874347520024,128.0,4FSK,1/4 LDPC,,50.7140491664064,64.0,π/4-DBPSK,1/4 LDPC,,54.33587434752005,128.0,4FSK,1/4 LDPC,
+274.0,WB1,GEO_1_1,35.859781802416784,34.19461245344837,,,,eb_n0_below_demodulation_threshold,46.216437634562,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245344837,256.0,4FSK,1/4 LDPC,,68.716437634562,2000.0,QPSK,1/2 LDPC,
+274.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+274.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+275.0,XW,LEO_Tilted_0_1,2.060602132930499,50.823459731381206,9.6,π/4-DBPSK,1/4 LDPC,,54.34528491249483,128.0,4FSK,1/4 LDPC,,50.823459731381206,64.0,π/4-DBPSK,1/4 LDPC,,54.44528491249483,128.0,4FSK,1/4 LDPC,
+275.0,WB1,GEO_1_1,35.85978180290008,34.19461245345747,,,,eb_n0_below_demodulation_threshold,46.216437634571065,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245345747,256.0,4FSK,1/4 LDPC,,68.7164376345711,2000.0,QPSK,1/2 LDPC,
+275.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+275.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+276.0,XW,LEO_Tilted_0_1,2.0996864580620964,50.83286884140037,9.6,π/4-DBPSK,1/4 LDPC,,54.354694022513996,128.0,4FSK,1/4 LDPC,,50.83286884140037,64.0,π/4-DBPSK,1/4 LDPC,,54.45469402251399,128.0,4FSK,1/4 LDPC,
+276.0,WB1,GEO_1_1,35.85978180338334,34.194612453466505,,,,eb_n0_below_demodulation_threshold,46.21643763458013,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453466505,256.0,4FSK,1/4 LDPC,,68.71643763458013,2000.0,QPSK,1/2 LDPC,
+276.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+276.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+277.0,XW,LEO_Tilted_0_1,2.138767411710182,50.84227643530937,9.6,π/4-DBPSK,1/4 LDPC,,54.364101616423,128.0,4FSK,1/4 LDPC,,50.84227643530937,64.0,π/4-DBPSK,1/4 LDPC,,54.464101616422994,128.0,4FSK,1/4 LDPC,
+277.0,WB1,GEO_1_1,35.8597818038666,34.1946124534756,,,,eb_n0_below_demodulation_threshold,46.2164376345892,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124534756,256.0,4FSK,1/4 LDPC,,68.71643763458923,2000.0,QPSK,1/2 LDPC,
+277.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+277.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+278.0,XW,LEO_Tilted_0_1,2.177844799167957,50.851682451584054,9.6,π/4-DBPSK,1/4 LDPC,,54.37350763269768,128.0,4FSK,1/4 LDPC,,50.851682451584054,64.0,π/4-DBPSK,1/4 LDPC,,54.473507632697675,128.0,4FSK,1/4 LDPC,
+278.0,WB1,GEO_1_1,35.8597818043499,34.19461245348464,,,,eb_n0_below_demodulation_threshold,46.216437634598265,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245348464,256.0,4FSK,1/4 LDPC,,68.71643763459826,2000.0,QPSK,1/2 LDPC,
+278.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+278.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+279.0,XW,LEO_Tilted_0_1,2.2169184240308155,50.86108682832591,9.6,π/4-DBPSK,1/4 LDPC,,54.38291200943951,128.0,4FSK,1/4 LDPC,,50.86108682832591,64.0,π/4-DBPSK,1/4 LDPC,,54.4829120094395,128.0,4FSK,1/4 LDPC,
+279.0,WB1,GEO_1_1,35.85978180483317,34.194612453493676,,,,eb_n0_below_demodulation_threshold,46.2164376346073,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453493676,256.0,4FSK,1/4 LDPC,,68.7164376346073,2000.0,QPSK,1/2 LDPC,
+279.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+279.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+280.0,XW,LEO_Tilted_0_1,2.2559880881885928,50.87048950326081,9.6,π/4-DBPSK,1/4 LDPC,,54.39231468437444,128.0,4FSK,1/4 LDPC,,50.87048950326081,64.0,π/4-DBPSK,1/4 LDPC,,54.492314684374435,128.0,4FSK,1/4 LDPC,
+280.0,WB1,GEO_1_1,35.85978180531645,34.19461245350277,,,,eb_n0_below_demodulation_threshold,46.21643763461634,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245350277,256.0,4FSK,1/4 LDPC,,68.71643763461634,2000.0,QPSK,1/2 LDPC,
+280.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+280.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+281.0,XW,LEO_Tilted_0_1,2.2950535918225428,50.97989041373987,9.6,π/4-DBPSK,1/4 LDPC,,54.60171559485349,128.0,4FSK,1/4 LDPC,,50.97989041373987,64.0,π/4-DBPSK,1/4 LDPC,,54.60171559485349,128.0,4FSK,1/4 LDPC,
+281.0,WB1,GEO_1_1,35.85978180579972,34.19461245351181,,,,eb_n0_below_demodulation_threshold,46.21643763462538,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245351181,256.0,4FSK,1/4 LDPC,,68.71643763462538,2000.0,QPSK,1/2 LDPC,
+281.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+281.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+282.0,XW,LEO_Tilted_0_1,2.334114733385026,50.989289496735296,9.6,π/4-DBPSK,1/4 LDPC,,54.61111467784892,128.0,4FSK,1/4 LDPC,,50.989289496735296,64.0,π/4-DBPSK,1/4 LDPC,,54.61111467784892,128.0,4FSK,1/4 LDPC,
+282.0,WB1,GEO_1_1,35.85978180628303,34.19461245352085,,,,eb_n0_below_demodulation_threshold,46.216437634634445,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245352085,256.0,4FSK,1/4 LDPC,,68.71643763463447,2000.0,QPSK,1/2 LDPC,
+282.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+282.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+283.0,XW,LEO_Tilted_0_1,2.373171309604661,50.99868668884292,9.6,π/4-DBPSK,1/4 LDPC,,54.620511869956545,128.0,4FSK,1/4 LDPC,,50.99868668884292,64.0,π/4-DBPSK,1/4 LDPC,,54.620511869956545,128.0,4FSK,1/4 LDPC,
+283.0,WB1,GEO_1_1,35.85978180676631,34.19461245352994,,,,eb_n0_below_demodulation_threshold,46.21643763464351,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245352994,256.0,4FSK,1/4 LDPC,,68.71643763464351,2000.0,QPSK,1/2 LDPC,
+283.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+283.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+284.0,XW,LEO_Tilted_0_1,2.412223115454058,51.00808192627551,9.6,π/4-DBPSK,1/4 LDPC,,54.62990710738913,128.0,4FSK,1/4 LDPC,,51.00808192627551,64.0,π/4-DBPSK,1/4 LDPC,,54.62990710738913,128.0,4FSK,1/4 LDPC,
+284.0,WB1,GEO_1_1,35.85978180724959,34.19461245353898,,,,eb_n0_below_demodulation_threshold,46.21643763465258,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245353898,256.0,4FSK,1/4 LDPC,,68.7164376346526,2000.0,QPSK,1/2 LDPC,
+284.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+284.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+285.0,XW,LEO_Tilted_0_1,2.451269944166838,51.017475144868,9.6,π/4-DBPSK,1/4 LDPC,,54.63930032598162,128.0,4FSK,1/4 LDPC,,51.017475144868,64.0,π/4-DBPSK,1/4 LDPC,,54.63930032598162,128.0,4FSK,1/4 LDPC,
+285.0,WB1,GEO_1_1,35.859781807732865,34.19461245354802,,,,eb_n0_below_demodulation_threshold,46.216437634661645,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245354802,256.0,4FSK,1/4 LDPC,,68.71643763466165,2000.0,QPSK,1/2 LDPC,
+285.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+285.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+286.0,XW,LEO_Tilted_0_1,2.490311587200675,51.126866280069805,9.6,π/4-DBPSK,1/4 LDPC,,54.64869146118343,128.0,4FSK,1/4 LDPC,,51.02686628006981,64.0,π/4-DBPSK,1/4 LDPC,,54.64869146118343,128.0,4FSK,1/4 LDPC,
+286.0,WB1,GEO_1_1,35.85978180821615,34.194612453557056,,,,eb_n0_below_demodulation_threshold,46.21643763467068,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453557056,256.0,4FSK,1/4 LDPC,,68.71643763467068,2000.0,QPSK,1/2 LDPC,
+286.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+286.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+287.0,XW,LEO_Tilted_0_1,2.529347834249585,51.236255266948774,9.6,π/4-DBPSK,1/4 LDPC,,54.7580804480624,128.0,4FSK,1/4 LDPC,,51.13625526694878,64.0,π/4-DBPSK,1/4 LDPC,,54.7580804480624,128.0,4FSK,1/4 LDPC,
+287.0,WB1,GEO_1_1,35.85978180869945,34.19461245356615,,,,eb_n0_below_demodulation_threshold,46.21643763467975,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245356615,256.0,4FSK,1/4 LDPC,,68.71643763467978,2000.0,QPSK,1/2 LDPC,
+287.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+287.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+288.0,XW,LEO_Tilted_0_1,2.568378473218654,51.2456420401864,9.6,π/4-DBPSK,1/4 LDPC,,54.76746722130002,128.0,4FSK,1/4 LDPC,,51.1456420401864,64.0,π/4-DBPSK,1/4 LDPC,,54.76746722130002,128.0,4FSK,1/4 LDPC,
+288.0,WB1,GEO_1_1,35.859781809182735,34.19461245357519,,,,eb_n0_below_demodulation_threshold,46.216437634688816,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245357519,256.0,4FSK,1/4 LDPC,,68.71643763468882,2000.0,QPSK,1/2 LDPC,
+288.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+288.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+289.0,XW,LEO_Tilted_0_1,2.6074032902233215,51.25502653407878,9.6,π/4-DBPSK,1/4 LDPC,,54.77685171519241,128.0,4FSK,1/4 LDPC,,51.155026534078786,64.0,π/4-DBPSK,1/4 LDPC,,54.77685171519241,128.0,4FSK,1/4 LDPC,
+289.0,WB1,GEO_1_1,35.85978180966603,34.19461245358423,,,,eb_n0_below_demodulation_threshold,46.216437634697854,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245358423,256.0,4FSK,1/4 LDPC,,68.71643763469785,2000.0,QPSK,1/2 LDPC,
+289.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+289.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+290.0,XW,LEO_Tilted_0_1,2.646422069575888,51.26440868253454,9.6,π/4-DBPSK,1/4 LDPC,,54.786233863648164,128.0,4FSK,1/4 LDPC,,51.16440868253454,64.0,π/4-DBPSK,1/4 LDPC,,54.786233863648164,128.0,4FSK,1/4 LDPC,
+290.0,WB1,GEO_1_1,35.85978181014933,34.19461245359332,,,,eb_n0_below_demodulation_threshold,46.21643763470692,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245359332,256.0,4FSK,1/4 LDPC,,68.71643763470695,2000.0,QPSK,1/2 LDPC,
+290.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+290.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+291.0,XW,LEO_Tilted_0_1,2.6854345937721296,51.27378841907276,9.6,π/4-DBPSK,1/4 LDPC,,54.795613600186385,128.0,4FSK,1/4 LDPC,,51.173788419072764,64.0,π/4-DBPSK,1/4 LDPC,,54.795613600186385,128.0,4FSK,1/4 LDPC,
+291.0,WB1,GEO_1_1,35.85978181063262,34.19461245360236,,,,eb_n0_below_demodulation_threshold,46.21643763471599,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245360236,256.0,4FSK,1/4 LDPC,,68.71643763471599,2000.0,QPSK,1/2 LDPC,
+291.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+291.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+292.0,XW,LEO_Tilted_0_1,2.7244406434880837,51.38316567682347,9.6,π/4-DBPSK,1/4 LDPC,,54.90499085793709,128.0,4FSK,1/4 LDPC,,51.28316567682347,64.0,π/4-DBPSK,1/4 LDPC,,54.90499085793709,128.0,4FSK,1/4 LDPC,
+292.0,WB1,GEO_1_1,35.859781811115916,34.194612453611455,,,,eb_n0_below_demodulation_threshold,46.216437634725054,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453611455,256.0,4FSK,1/4 LDPC,,68.71643763472508,2000.0,QPSK,1/2 LDPC,
+292.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+292.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+293.0,XW,LEO_Tilted_0_1,2.7634399975666084,51.39254038852562,9.6,π/4-DBPSK,1/4 LDPC,,54.914365569639244,128.0,4FSK,1/4 LDPC,,51.29254038852562,64.0,π/4-DBPSK,1/4 LDPC,,54.914365569639244,128.0,4FSK,1/4 LDPC,
+293.0,WB1,GEO_1_1,35.85978181159921,34.19461245362049,,,,eb_n0_below_demodulation_threshold,46.21643763473412,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245362049,256.0,4FSK,1/4 LDPC,,68.71643763473412,2000.0,QPSK,1/2 LDPC,
+293.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+293.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+294.0,XW,LEO_Tilted_0_1,2.802432433003792,51.40191248652482,9.6,π/4-DBPSK,1/4 LDPC,,54.92373766763848,128.0,4FSK,1/4 LDPC,,51.30191248652483,64.0,π/4-DBPSK,1/4 LDPC,,54.92373766763848,128.0,4FSK,1/4 LDPC,
+294.0,WB1,GEO_1_1,35.85978181208251,34.19461245362953,,,,eb_n0_below_demodulation_threshold,46.21643763474316,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245362953,256.0,4FSK,1/4 LDPC,,68.71643763474316,2000.0,QPSK,1/2 LDPC,
+294.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+294.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+295.0,XW,LEO_Tilted_0_1,2.8414177249470365,51.41128190277453,9.6,π/4-DBPSK,1/4 LDPC,,54.93310708388816,128.0,4FSK,1/4 LDPC,,51.31128190277454,64.0,π/4-DBPSK,1/4 LDPC,,54.93310708388816,128.0,4FSK,1/4 LDPC,
+295.0,WB1,GEO_1_1,35.859781812565814,34.19461245363863,,,,eb_n0_below_demodulation_threshold,46.216437634752225,9.6,π/4-DBPSK,1/4 LDPC,,58.19461245363863,256.0,4FSK,1/4 LDPC,,68.71643763475225,2000.0,QPSK,1/2 LDPC,
+295.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+295.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+296.0,XW,LEO_Tilted_0_1,2.880395646675944,51.420648568832206,9.6,π/4-DBPSK,1/4 LDPC,,54.94247374994586,128.0,4FSK,1/4 LDPC,,51.32064856883221,64.0,π/4-DBPSK,1/4 LDPC,,54.94247374994586,128.0,4FSK,1/4 LDPC,
+296.0,WB1,GEO_1_1,35.85978181304916,34.194612453647665,,,,eb_n0_below_demodulation_threshold,46.21643763476129,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453647665,256.0,4FSK,1/4 LDPC,,68.71643763476129,2000.0,QPSK,1/2 LDPC,
+296.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+296.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+297.0,XW,LEO_Tilted_0_1,2.9193659696013423,51.430012415860574,9.6,π/4-DBPSK,1/4 LDPC,,54.9518375969742,128.0,4FSK,1/4 LDPC,,51.33001241586058,64.0,π/4-DBPSK,1/4 LDPC,,54.9518375969742,128.0,4FSK,1/4 LDPC,
+297.0,WB1,GEO_1_1,35.859781813532464,34.1946124536567,,,,eb_n0_below_demodulation_threshold,46.21643763477033,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124536567,256.0,4FSK,1/4 LDPC,,68.71643763477033,2000.0,QPSK,1/2 LDPC,
+297.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+297.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+298.0,XW,LEO_Tilted_0_1,2.9583284632460827,51.53937337462423,9.6,π/4-DBPSK,1/4 LDPC,,55.06119855573786,128.0,4FSK,1/4 LDPC,,51.43937337462421,64.0,π/4-DBPSK,1/4 LDPC,,55.06119855573786,128.0,4FSK,1/4 LDPC,
+298.0,WB1,GEO_1_1,35.85978181401576,34.1946124536658,,,,eb_n0_below_demodulation_threshold,46.216437634779396,9.6,π/4-DBPSK,1/4 LDPC,,58.1946124536658,256.0,4FSK,1/4 LDPC,,68.71643763477942,2000.0,QPSK,1/2 LDPC,
+298.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+298.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+299.0,XW,LEO_Tilted_0_1,2.997282895244161,51.54873137549066,9.6,π/4-DBPSK,1/4 LDPC,,55.07055655660429,128.0,4FSK,1/4 LDPC,,51.44873137549064,64.0,π/4-DBPSK,1/4 LDPC,,55.07055655660429,128.0,4FSK,1/4 LDPC,
+299.0,WB1,GEO_1_1,35.85978181449902,34.194612453674836,,,,eb_n0_below_demodulation_threshold,46.21643763478846,9.6,π/4-DBPSK,1/4 LDPC,,58.194612453674836,256.0,4FSK,1/4 LDPC,,68.71643763478846,2000.0,QPSK,1/2 LDPC,
+299.0,WB2,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
+299.0,REL,,,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system,,,,,no_satellites_in_system
